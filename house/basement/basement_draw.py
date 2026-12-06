@@ -129,11 +129,11 @@ def main():
     s.text(-run / 2, gap_bot + 22, f'opening {fmt(st["opening_width"])}', 6, "middle")
 
     # --- room labels ---
-    s.text(W / 4, (bd + S) / 2 - 35, "Basement", 16, "middle", "#000")
+    s.text(183, 110, "Basement", 16, "middle", "#000")
     ceil = d.get("ceiling")
     if ceil:
         jh = ceil["joist_height"]
-        s.text(W / 4, (bd + S) / 2 - 25, f'Ceiling (bottom of joists): {fmt(jh)} ({ftin(jh)})', 6, "middle", "#444")
+        s.text(183, 120, f'Ceiling to joists: {fmt(jh)} ({ftin(jh)})', 5.5, "middle", "#444")
     s.text(bx + bw / 2, 30, "Bump-out", 9, "middle", "#000")
     s.text(bx + bw / 2, 40, "(under kitchen)", 6, "middle", "#666")
     s.text(bx / 2, bd - 10, "solid wall (under porch)", 8, "middle", "#666")
@@ -147,6 +147,20 @@ def main():
     s.text(fx + f["width_ew"] / 2, fy + f["depth_ns"] / 2 + 9, f'{fmt(f["width_ew"])} × {fmt(f["depth_ns"])}', 5, "middle")
     s.hdim(0, fx, fy + 1, fmt(f["gap_west"]))
     s.vdim(fx + f["width_ew"] / 2, fy + f["depth_ns"], S, fmt(f["gap_south"]), left=False)
+
+    # --- ducts (overhead) ---
+    for i, du in enumerate(d.get("ducts", []), 1):
+        if du.get("direction", "N-S") != "N-S":
+            continue
+        dx, dw = du["gap_west"], du["width"]
+        y2 = fy if du.get("from_furnace") else S
+        s.add(f'<rect x="{dx:g}" y="{bd:g}" width="{dw:g}" height="{y2 - bd:g}" '
+              'fill="#e8f1f8" stroke="#4a7ba6" stroke-width="0.6" stroke-dasharray="4 2"/>')
+        label = f'Duct {i} overhead, {fmt(dw)} wide'
+        if "bottom_height" in du:
+            label += f', bottom {fmt(du["bottom_height"])} above floor'
+        s.text(dx + dw / 2 + 2, bd + 60, label, 6, "middle", "#4a7ba6", rotate=-90)
+        s.hdim(0, dx, bd + 25, fmt(dx))
 
     # --- water heater ---
     wh = d["water_heater"]
@@ -173,7 +187,8 @@ def main():
     r1 = p1["diameter"] / 2
     c1x, c1y = p1["gap_west"] + r1, S - p1["gap_south"] - r1
     s.add(f'<circle cx="{c1x:g}" cy="{c1y:g}" r="{r1:g}" fill="#666" stroke="#000" stroke-width="0.6"/>')
-    s.text(c1x + 5, c1y - 1.5, f'Sewer pipe 1 ({fmt(p1["diameter"])}, from wall)', 6, extra=' fill-opacity="1"')
+    s.text(c1x + 5, c1y - 1.5, f'Sewer pipe 1 ({fmt(p1["diameter"])}, from wall)', 6,
+           extra=' paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"')
     s.hdim(0, p1["gap_west"], c1y + 6, fmt(p1["gap_west"]), size=5, tick=2, above=False)
     s.vdim(-10, c1y + r1, S, fmt(p1["gap_south"]))
 

@@ -103,3 +103,11 @@ diameter       = 3
 center_north   = 91     # main north wall (not the bump-out) to the center of the post
 note = "Steel post under the beam."
 measured = true
+
+[[ducts]]
+direction      = "N-S"
+gap_west       = 49     # west wall to the west edge of the duct
+width          = 13.5
+from_furnace   = true   # runs from the top of the furnace to the north wall
+note = "Main duct, overhead. Height (floor to bottom of duct) not measured yet."
+measured = true
