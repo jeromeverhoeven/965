@@ -32,6 +32,7 @@
 <text x="-40" y="100" font-size="7" text-anchor="middle" fill="#333">Stairs UP (to 1st floor)</text>
 <text x="-40" y="108" font-size="6" text-anchor="middle" fill="#444">opening 36"</text>
 <text x="63.5" y="162.5" font-size="16" text-anchor="middle" fill="#000">Basement</text>
+<text x="63.5" y="172.5" font-size="6" text-anchor="middle" fill="#444">Ceiling (bottom of joists): 86" (7'-2")</text>
 <text x="196" y="30" font-size="9" text-anchor="middle" fill="#000">Bump-out</text>
 <text x="196" y="40" font-size="6" text-anchor="middle" fill="#666">(under kitchen)</text>
 <text x="69" y="40" font-size="8" text-anchor="middle" fill="#666">solid wall (under porch)</text>

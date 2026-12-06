@@ -20,6 +20,7 @@
 
 - Main room 254" × 295" (21'-2" × 24'-7"), plus a 116" × 50" bump-out under the kitchen (345" / 28'-9" total N-S)
 - Stairs: 36" opening in the west wall, at the north end
+- Ceiling: 86" (7'-2") from the floor to the bottom of the joists
 - Main beam (4¾" wide, bottom 77" / 6'-5" above the floor) runs north to south down the middle, 6" west of the bump-out's west wall; it sits in a pocket in the north wall
 - Two steel posts under the beam, both 3" across: post 1 centered 103½" from the south wall, post 2 centered 91" from the main north wall (about 100" apart)
 - Furnace and water heater in the SW corner; electrical panel on the south wall

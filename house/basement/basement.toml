@@ -16,6 +16,11 @@ bumpout_width  = 116    # flush with the NE corner
 note = "Bump-out is under the kitchen, toward the front window. Rest of the north wall is solid (under the porch)."
 measured = true
 
+[ceiling]
+joist_height   = 86     # floor to the bottom of the floor joists (bare concrete floor)
+note = "No finished ceiling. The main beam hangs 9 in. below the joists (bottom at 77 in.)."
+measured = true
+
 [stairs]
 wall           = "west"
 opening_width  = 36     # along the west wall, starting right at the north wall

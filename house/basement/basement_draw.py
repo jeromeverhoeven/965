@@ -130,6 +130,10 @@ def main():
 
     # --- room labels ---
     s.text(W / 4, (bd + S) / 2 - 35, "Basement", 16, "middle", "#000")
+    ceil = d.get("ceiling")
+    if ceil:
+        jh = ceil["joist_height"]
+        s.text(W / 4, (bd + S) / 2 - 25, f'Ceiling (bottom of joists): {fmt(jh)} ({ftin(jh)})', 6, "middle", "#444")
     s.text(bx + bw / 2, 30, "Bump-out", 9, "middle", "#000")
     s.text(bx + bw / 2, 40, "(under kitchen)", 6, "middle", "#666")
     s.text(bx / 2, bd - 10, "solid wall (under porch)", 8, "middle", "#666")

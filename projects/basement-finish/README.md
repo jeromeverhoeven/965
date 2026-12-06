@@ -26,6 +26,7 @@ From the measured plan:
 - **Stairs** come in through the west wall at the north end.
 - **Main beam** runs north–south down the middle, with **two steel posts** under it about 100" apart. A north–south wall along the beam would hide both posts.
 - **Beam height:** the bottom of the beam is 77" (6'-5") above the floor. Building codes commonly allow beams and ducts in a finished basement down to about 6'-4" above the *finished* floor, so new flooring could use up most of that 1". Check the rule with Sun Prairie building inspection before choosing flooring or adding a ceiling under the beam.
+- **Ceiling height:** 86" (7'-2") from the floor to the bottom of the joists, so the beam hangs 9" below them. The common minimum for a finished basement room is 7'-0" (84"). Drywall fastened directly to the joists, plus thin flooring, keeps about 85"; dropping the ceiling to hide ducts or pipes would go under the minimum. Plan to box in the beam and ducts instead of lowering the whole ceiling.
 
 ## Decisions
 | Date | Decision | Why |
