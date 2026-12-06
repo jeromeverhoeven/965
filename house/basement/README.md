@@ -25,6 +25,7 @@
 - Two steel posts under the beam, both 3" across: post 1 centered 103½" from the south wall, post 2 centered 91" from the main north wall (about 100" apart)
 - Furnace and water heater in the SW corner; electrical panel on the south wall
 - Duct 1 (13½" wide, overhead) runs from the top of the furnace north to the north wall, 49" from the west wall
+- Duct 2 (25" wide, overhead) runs north from the top of the furnace beside duct 1, 63½" from the west wall, and stops 74½" short of the north wall
 - Water softener against the east wall: brine tank (18½" across) 101" from the south wall, and resin tank (8" across) just north of it, 121" from the south wall
 - Sewer pipe 1 comes out of the west wall; sewer pipe 2 comes up through the floor near the east wall; floor drain between them
 

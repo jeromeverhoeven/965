@@ -111,3 +111,12 @@ width          = 13.5
 from_furnace   = true   # runs from the top of the furnace to the north wall
 note = "Main duct, overhead. Height (floor to bottom of duct) not measured yet."
 measured = true
+
+[[ducts]]
+direction      = "N-S"
+gap_west       = 63.5   # west wall to the west edge of the duct
+width          = 25
+from_furnace   = true   # runs north from the top of the furnace...
+stop_north     = 74.5   # ...and stops this far short of the main north wall
+note = "Duct, overhead, beside duct 1. Height (floor to bottom of duct) not measured yet."
+measured = true

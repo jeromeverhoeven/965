@@ -153,14 +153,20 @@ def main():
         if du.get("direction", "N-S") != "N-S":
             continue
         dx, dw = du["gap_west"], du["width"]
-        y2 = fy if du.get("from_furnace") else S
-        s.add(f'<rect x="{dx:g}" y="{bd:g}" width="{dw:g}" height="{y2 - bd:g}" '
+        y1 = bd + du.get("stop_north", 0)          # north end (main north wall unless it stops short)
+        y2 = fy if du.get("from_furnace") else S   # south end
+        s.add(f'<rect x="{dx:g}" y="{y1:g}" width="{dw:g}" height="{y2 - y1:g}" '
               'fill="#e8f1f8" stroke="#4a7ba6" stroke-width="0.6" stroke-dasharray="4 2"/>')
         label = f'Duct {i} overhead, {fmt(dw)} wide'
         if "bottom_height" in du:
             label += f', bottom {fmt(du["bottom_height"])} above floor'
-        s.text(dx + dw / 2 + 2, bd + 60, label, 6, "middle", "#4a7ba6", rotate=-90)
-        s.hdim(0, dx, bd + 25, fmt(dx))
+        half = 0.52 * 5 * len(label) / 2           # rough half-length of the label
+        s.text(dx + dw / 2 + 2, y1 + 8 + half, label, 5, "middle", "#4a7ba6", rotate=-90)
+        if "stop_north" in du:
+            s.vdim(dx + dw - 4, bd, y1, fmt(du["stop_north"]), size=5, tick=2)
+            s.hdim(0, dx, y1 + 25, fmt(dx))
+        else:
+            s.hdim(0, dx, bd + 25, fmt(dx))
 
     # --- water heater ---
     wh = d["water_heater"]
