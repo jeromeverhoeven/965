@@ -1,8 +1,8 @@
 # Basement finish
 
-**Status:** Idea  <!-- Idea → Designing → Permitted → Building → Done -->
+**Status:** Designing  <!-- Idea → Designing → Permitted → Building → Done -->
 
-The basement has been measured: see [house/basement](../../house/basement/README.md). The next step is deciding what we want down here.
+The basement has been measured, and that plan is now the frozen baseline: see [house/basement](../../house/basement/README.md) (git tag `basement-existing-2026-12-06`). Design options go in [design/](./design/README.md).
 
 ![Basement as it is now](../../house/basement/basement.png)
 
@@ -37,6 +37,7 @@ From the measured plan:
 | Date | Decision | Why |
 |---|---|---|
 | 2026-12-06 | Measured the basement as it is now | Starting point for the design |
+| 2026-12-06 | Froze the measured plan as the baseline (tag `basement-existing-2026-12-06`) | Every design option starts from the same, unchanging existing-conditions drawing |
 
 ## Open questions
 - What do we want the space for (family room, bedroom, office, bathroom, storage, workshop, laundry)?

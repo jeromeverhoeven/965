@@ -6,7 +6,7 @@ Everything about the house at 965 Pilgrim: how it is now, and every project that
 
 | Project | What it is | Status |
 |---|---|---|
-| [Basement finish](./projects/basement-finish/README.md) | Finish and improve the basement | Idea: measured, goals not set yet |
+| [Basement finish](./projects/basement-finish/README.md) | Finish and improve the basement | Designing: existing conditions measured and frozen as the baseline |
 | [Expansion](./projects/expansion/README.md) | Add a 5th bedroom and an office: new garage vs. addition | On hold |
 
 Status steps: **Idea → Designing → Permitted → Building → Done**
@@ -16,7 +16,7 @@ Status steps: **Idea → Designing → Permitted → Building → Done**
 | What | Where |
 |---|---|
 | Upper and lower floor plans | [house/floor-plans](./house/floor-plans/) |
-| Basement plan (measured) | [house/basement](./house/basement/README.md) |
+| Basement plan: existing conditions (the baseline for design) | [house/basement](./house/basement/README.md) |
 
 ![Basement](./house/basement/basement.png)
 

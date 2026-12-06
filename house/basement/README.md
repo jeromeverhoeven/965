@@ -1,4 +1,10 @@
-# Basement (as it is now)
+# Basement: existing conditions
+
+> **This is the baseline.** It shows the basement exactly as it is, as measured in December 2026. Proposed changes never go here; they go in [projects/basement-finish/design](../../projects/basement-finish/design/README.md).
+>
+> Edit these files only to fix a measurement or add something that was already there. Once a project is built, update them to match what was built.
+>
+> The version every design starts from is saved in git as the tag **`basement-existing-2026-12-06`**.
 
 ![Basement plan](./basement.png)
 

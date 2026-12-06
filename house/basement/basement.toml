@@ -8,6 +8,10 @@
 # nearest edge of the item (the same way you'd measure with a tape).
 # measured = true means taped on site; false means guessed / placeholder.
 
+[drawing]
+title    = "BASEMENT: EXISTING CONDITIONS"
+subtitle = "965 Pilgrim · as measured Dec 2026 · the baseline, not a proposal"
+
 [outline]
 length_total   = 345    # N-S, south wall to back of bump-out
 width          = 254    # E-W

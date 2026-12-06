@@ -271,6 +271,13 @@ def main():
     s.hdim(bx, W, -20, f"{fmt(bw)} ({ftin(bw)})", size=8, tick=5, color=c)
     s.vdim(bx - 13, 0, bd, fmt(bd), size=8, tick=5, color=c)
 
+    # --- title ---
+    dr = d.get("drawing")
+    if dr:
+        s.text(-80, -36, dr["title"], 9, "start", "#000", extra=' font-weight="bold"')
+        if "subtitle" in dr:
+            s.text(-80, -27, dr["subtitle"], 5.5, "start", "#444")
+
     # --- north arrow ---
     s.add(f'<g transform="translate({-run - 20:g},-30)"><polygon points="0,-12 5,2 0,-2 -5,2" fill="#222"/>'
           '<text x="0" y="14" font-size="9" text-anchor="middle">N</text></g>')
