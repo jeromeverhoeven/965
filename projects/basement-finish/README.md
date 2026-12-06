@@ -27,6 +27,10 @@ From the measured plan:
 - **Main beam** runs north–south down the middle, with **two steel posts** under it about 100" apart. A north–south wall along the beam would hide both posts.
 - **Beam height:** the bottom of the beam is 77" (6'-5") above the floor. Building codes commonly allow beams and ducts in a finished basement down to about 6'-4" above the *finished* floor, so new flooring could use up most of that 1". Check the rule with Sun Prairie building inspection before choosing flooring or adding a ceiling under the beam.
 - **Ceiling height:** 86" (7'-2") from the floor to the bottom of the joists, so the beam hangs 9" below them. The common minimum for a finished basement room is 7'-0" (84"). Drywall fastened directly to the joists, plus thin flooring, keeps about 85"; dropping the ceiling to hide ducts or pipes would go under the minimum. Plan to box in the beam and ducts instead of lowering the whole ceiling.
+- **Ducts are the lowest thing on the ceiling:** ducts 1 and 2 hang to 74½" (6'-2½") above the floor, about 1½" lower than the common 6'-4" limit for beams and ducts, even before flooring. Across the band they cover (49" to 88½" from the west wall, from the furnace north), plan for one of these:
+  - Re-duct or reshape them (for example, flatter, wider ducts fitted up between the joists) so they hang no lower than about 76". An HVAC contractor can say what's possible.
+  - Keep that band as non-living space (utility, storage, a hallway) under a soffit, and put rooms elsewhere.
+  - Ask Sun Prairie building inspection whether the low spot is acceptable as it is.
 
 ## Decisions
 | Date | Decision | Why |

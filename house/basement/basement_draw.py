@@ -157,9 +157,10 @@ def main():
         y2 = fy if du.get("from_furnace") else S   # south end
         s.add(f'<rect x="{dx:g}" y="{y1:g}" width="{dw:g}" height="{y2 - y1:g}" '
               'fill="#e8f1f8" stroke="#4a7ba6" stroke-width="0.6" stroke-dasharray="4 2"/>')
-        label = f'Duct {i} overhead, {fmt(dw)} wide'
         if "bottom_height" in du:
-            label += f', bottom {fmt(du["bottom_height"])} above floor'
+            label = f'Duct {i}, {fmt(dw)} wide, bottom {fmt(du["bottom_height"])}'
+        else:
+            label = f'Duct {i} overhead, {fmt(dw)} wide'
         half = 0.52 * 5 * len(label) / 2           # rough half-length of the label
         s.text(dx + dw / 2 + 2, y1 + 8 + half, label, 5, "middle", "#4a7ba6", rotate=-90)
         if "stop_north" in du:
