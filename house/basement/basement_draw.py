@@ -100,7 +100,10 @@ def main():
         s.add(f'<rect x="{be - bmw:g}" y="{bd:g}" width="{bmw:g}" height="{S - bd:g}" '
               'fill="#f6efe4" stroke="#8a6d3b" stroke-width="0.6" stroke-dasharray="4 2"/>')
         s.hdim(be, bx, bd + 12, fmt(bm["gap_west_of_bumpout"]), size=5, tick=2)
-        s.text(be + 2.6, bd + 70, f'Beam overhead, {fmt(bmw)} wide (N–S)', 6, "middle", "#8a6d3b", rotate=90)
+        label = f'Beam overhead, {fmt(bmw)} wide'
+        if "bottom_height" in bm:
+            label += f', bottom {fmt(bm["bottom_height"])} ({ftin(bm["bottom_height"])}) above floor'
+        s.text(be + 2.6, bd + 95, label, 6, "middle", "#8a6d3b", rotate=90)
         # support posts under the beam, measured to the post center from either
         # the south wall (center_south) or the main north wall (center_north)
         for i, post in enumerate(bm.get("posts", []), 1):

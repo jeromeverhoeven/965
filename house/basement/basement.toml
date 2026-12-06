@@ -82,8 +82,9 @@ measured = true
 [beam]
 width          = 4.75
 gap_west_of_bumpout = 6  # bump-out's west wall to the east face of the beam, at the north wall
+bottom_height  = 77     # floor to the bottom of the beam
 runs           = "N-S, north wall to south wall, down the middle"
-note = "Wood beam, overhead; sits in a pocket in the north wall. Height not measured yet. Two steel posts under it (see beam.posts)."
+note = "Wood beam, overhead; sits in a pocket in the north wall. Bottom is 77 in. above the floor. Two steel posts under it (see beam.posts)."
 measured = true
 
 [[beam.posts]]
