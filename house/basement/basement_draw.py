@@ -100,14 +100,19 @@ def main():
         s.add(f'<rect x="{be - bmw:g}" y="{bd:g}" width="{bmw:g}" height="{S - bd:g}" '
               'fill="#f6efe4" stroke="#8a6d3b" stroke-width="0.6" stroke-dasharray="4 2"/>')
         s.hdim(be, bx, bd + 12, fmt(bm["gap_west_of_bumpout"]), size=5, tick=2)
-        s.text(be - bmw - 3, bd + 70, f'Beam overhead, {fmt(bmw)} wide (N–S)', 6, "middle", "#8a6d3b", rotate=-90)
-        # support posts under the beam (center_south = south wall to post center)
+        s.text(be + 2.6, bd + 70, f'Beam overhead, {fmt(bmw)} wide (N–S)', 6, "middle", "#8a6d3b", rotate=90)
+        # support posts under the beam, measured to the post center from either
+        # the south wall (center_south) or the main north wall (center_north)
         for i, post in enumerate(bm.get("posts", []), 1):
             pr = post["diameter"] / 2
-            pcx, pcy = be - bmw / 2, S - post["center_south"]
+            pcx = be - bmw / 2
+            pcy = bd + post["center_north"] if "center_north" in post else S - post["center_south"]
             s.add(f'<circle cx="{pcx:g}" cy="{pcy:g}" r="{pr:g}" fill="#333" stroke="#000" stroke-width="0.5"/>')
             s.text(pcx - pr - 8, pcy + 2, f'Post {i} ⌀{fmt(post["diameter"])}', 6, "end", "#000")
-            s.vdim(pcx - pr - 4, pcy, S, fmt(post["center_south"]), size=5, tick=2)
+            if "center_north" in post:
+                s.vdim(pcx - pr - 4, bd, pcy, fmt(post["center_north"]), size=5, tick=2)
+            else:
+                s.vdim(pcx - pr - 4, pcy, S, fmt(post["center_south"]), size=5, tick=2)
 
     # --- stairs (outside the west wall) ---
     run = st["run"]
