@@ -64,3 +64,10 @@ gap_east       = 56
 gap_north      = 164.5  # from the back wall of the bump-out
 note = "Between the two sewer pipes; they connect under the floor."
 measured = true
+
+[brine_tank]
+diameter       = 18.5
+gap_east       = 2.5
+gap_south      = 101
+note = "Water softener brine tank. Softener (resin) tank not measured yet."
+measured = true

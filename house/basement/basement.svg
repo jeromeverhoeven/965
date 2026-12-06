@@ -76,6 +76,15 @@
 <line x1="229" y1="164.5" x2="235" y2="164.5" stroke="#777" stroke-width="0.5"/>
 <text x="229" y="82.25" font-size="6" text-anchor="middle" fill="#444" transform="rotate(-90 229 82.25)">164½"</text>
 <line x1="198" y1="164.5" x2="229" y2="164.5" stroke="#999" stroke-width="0.3" stroke-dasharray="2 2"/>
+<circle cx="242.25" cy="234.75" r="9.25" fill="#eef4fb" stroke="#333" stroke-width="1"/>
+<text x="242.25" y="236.75" font-size="5" text-anchor="middle" fill="#000">Brine</text>
+<text x="242.25" y="241.75" font-size="4" text-anchor="middle" fill="#444">⌀18½"</text>
+<text x="230" y="233.75" font-size="6" text-anchor="end" fill="#000">Water softener</text>
+<text x="230" y="240.75" font-size="5" text-anchor="end" fill="#444">brine tank, 2½" from E wall</text>
+<line x1="242.25" y1="244" x2="242.25" y2="345" stroke="#777" stroke-width="0.5"/>
+<line x1="239.25" y1="244" x2="245.25" y2="244" stroke="#777" stroke-width="0.5"/>
+<line x1="239.25" y1="345" x2="245.25" y2="345" stroke="#777" stroke-width="0.5"/>
+<text x="239.25" y="294.5" font-size="6" text-anchor="middle" fill="#444" transform="rotate(-90 239.25 294.5)">101"</text>
 <line x1="0" y1="365" x2="254" y2="365" stroke="#444" stroke-width="0.5"/>
 <line x1="0" y1="360" x2="0" y2="370" stroke="#444" stroke-width="0.5"/>
 <line x1="254" y1="360" x2="254" y2="370" stroke="#444" stroke-width="0.5"/>
