@@ -170,17 +170,31 @@ def main():
     s.vdim(vx, 0, fd["gap_north"], fmt(fd["gap_north"]))
     s.line(dcx + rd, fd["gap_north"], vx - 3, fd["gap_north"], "#999", 0.3, "2 2")
 
-    # --- water softener brine tank ---
-    bt = d.get("brine_tank")
+    # --- water softener: resin tank + brine tank ---
+    bt, rt = d.get("brine_tank"), d.get("softener_tank")
+    lx = None
+    if rt:
+        rr = rt["diameter"] / 2
+        rcx, rcy = W - rt["gap_east"] - rr, S - rt["gap_south"] - rr
+        s.add(f'<circle cx="{rcx:g}" cy="{rcy:g}" r="{rr:g}" fill="#eef4fb" stroke="#333" stroke-width="1"/>')
+        lx = rcx - rr
     if bt:
         rb = bt["diameter"] / 2
         bcx, bcy = W - bt["gap_east"] - rb, S - bt["gap_south"] - rb
         s.add(f'<circle cx="{bcx:g}" cy="{bcy:g}" r="{rb:g}" fill="#eef4fb" stroke="#333" stroke-width="1"/>')
         s.text(bcx, bcy + 2, "Brine", 5, "middle", "#000")
-        s.text(bcx, bcy + 7, f'⌀{fmt(bt["diameter"])}', 4, "middle")
-        s.text(bcx - rb - 3, bcy - 1, "Water softener", 6, "end", "#000")
-        s.text(bcx - rb - 3, bcy + 6, f'brine tank, {fmt(bt["gap_east"])} from E wall', 5, "end")
-        s.vdim(bcx, bcy + rb, S, fmt(bt["gap_south"]))
+        lx = min(lx, bcx - rb) if lx is not None else bcx - rb
+    if rt or bt:
+        tx = lx - 12                      # right edge of the labels
+        top = (rcy if rt else bcy) - 1
+        s.text(tx, top, "Water softener", 6, "end", "#000")
+        if rt:
+            s.text(tx, rcy + 6, f'resin tank ⌀{fmt(rt["diameter"])}, {fmt(rt["gap_east"])} from E wall', 5, "end")
+            s.line(tx + 1, rcy + 4, rcx - rr, rcy, "#999", 0.3)
+            s.vdim(lx - 5, rcy + rr, S, fmt(rt["gap_south"]))
+        if bt:
+            s.text(tx, bcy + 6, f'brine tank ⌀{fmt(bt["diameter"])}, {fmt(bt["gap_east"])} from E wall', 5, "end")
+            s.vdim(bcx, bcy + rb, S, fmt(bt["gap_south"]))
 
     # --- overall dimensions ---
     c = "#444"

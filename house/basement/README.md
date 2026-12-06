@@ -21,7 +21,7 @@
 - Main room 254" × 295" (21'-2" × 24'-7"), plus a 116" × 50" bump-out under the kitchen (345" / 28'-9" total N-S)
 - Stairs: 36" opening in the west wall, at the north end
 - Furnace and water heater in the SW corner; electrical panel on the south wall
-- Water softener brine tank (18½" across) against the east wall, 101" from the south wall
+- Water softener against the east wall: brine tank (18½" across) 101" from the south wall, and resin tank (8" across) just north of it, 121" from the south wall
 - Sewer pipe 1 comes out of the west wall; sewer pipe 2 comes up through the floor near the east wall; floor drain between them
 
 Not measured yet: the stair run (drawn as 80") and how far the panel sticks out (drawn as 4").

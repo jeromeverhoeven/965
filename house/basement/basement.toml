@@ -69,5 +69,12 @@ measured = true
 diameter       = 18.5
 gap_east       = 2.5
 gap_south      = 101
-note = "Water softener brine tank. Softener (resin) tank not measured yet."
+note = "Water softener brine tank (the salt tank)."
+measured = true
+
+[softener_tank]
+diameter       = 8
+gap_east       = 10
+gap_south      = 121
+note = "Water softener resin tank (the tall cylinder), just north of the brine tank."
 measured = true
