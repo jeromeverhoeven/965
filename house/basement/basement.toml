@@ -83,5 +83,11 @@ measured = true
 width          = 4.75
 gap_west_of_bumpout = 6  # bump-out's west wall to the east face of the beam, at the north wall
 runs           = "N-S, north wall to south wall, down the middle"
-note = "Wood beam, overhead; sits in a pocket in the north wall. Height and support posts not measured yet."
+note = "Wood beam, overhead; sits in a pocket in the north wall. Height not measured yet. Two posts; post 2 not measured yet."
+measured = true
+
+[[beam.posts]]
+diameter       = 3
+center_south   = 103.5  # south wall to the center of the post
+note = "Steel post under the beam."
 measured = true

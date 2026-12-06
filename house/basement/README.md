@@ -21,6 +21,7 @@
 - Main room 254" × 295" (21'-2" × 24'-7"), plus a 116" × 50" bump-out under the kitchen (345" / 28'-9" total N-S)
 - Stairs: 36" opening in the west wall, at the north end
 - Main beam (4¾" wide, overhead) runs north to south down the middle, 6" west of the bump-out's west wall; it sits in a pocket in the north wall
+- Two steel posts under the beam: post 1 is 3" across, centered 103½" from the south wall (post 2 not measured yet)
 - Furnace and water heater in the SW corner; electrical panel on the south wall
 - Water softener against the east wall: brine tank (18½" across) 101" from the south wall, and resin tank (8" across) just north of it, 121" from the south wall
 - Sewer pipe 1 comes out of the west wall; sewer pipe 2 comes up through the floor near the east wall; floor drain between them
