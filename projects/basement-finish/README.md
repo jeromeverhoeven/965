@@ -24,6 +24,7 @@ From the measured plan:
 - **Sewer pipe 2** comes up through the floor near the east wall, with the **floor drain** close by. That corner is the easiest place for a bathroom or wet bar.
 - **Sewer pipe 1** comes out of the west wall and down to the floor.
 - **Stairs** come in through the west wall at the north end.
+- **One window**, on the south wall, 34" wide with its sill 70" above the floor. That is far too high for an egress window (the usual maximum sill height is 44"), so a basement **bedroom** would need a new egress window, typically with a window well dug outside.
 - **Main beam** runs north–south down the middle, with **two steel posts** under it about 100" apart. A north–south wall along the beam would hide both posts.
 - **Beam height:** the bottom of the beam is 77" (6'-5") above the floor. Building codes commonly allow beams and ducts in a finished basement down to about 6'-4" above the *finished* floor, so new flooring could use up most of that 1". Check the rule with Sun Prairie building inspection before choosing flooring or adding a ceiling under the beam.
 - **Ceiling height:** 86" (7'-2") from the floor to the bottom of the joists, so the beam hangs 9" below them. The common minimum for a finished basement room is 7'-0" (84"). Drywall fastened directly to the joists, plus thin flooring, keeps about 85"; dropping the ceiling to hide ducts or pipes would go under the minimum. Plan to box in the beam and ducts instead of lowering the whole ceiling.
@@ -39,7 +40,6 @@ From the measured plan:
 
 ## Open questions
 - What do we want the space for (family room, bedroom, office, bathroom, storage, workshop, laundry)?
-- Are there windows? Any bedroom needs an egress window.
 - Ceiling height, and where do the ducts and beams run?
 - Has the basement ever been wet? Is there a sump pump?
 - Where are the washer and dryer now, if they're down here?

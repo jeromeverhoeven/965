@@ -247,6 +247,20 @@ def main():
             s.text(tx, bcy + 6, f'brine tank ⌀{fmt(bt["diameter"])}, {fmt(bt["gap_east"])} from E wall', 5, "end")
             s.vdim(bcx, bcy + rb, S, fmt(bt["gap_south"]))
 
+    # --- windows (south wall) ---
+    for wi in d.get("windows", []):
+        if wi["wall"] != "south":
+            continue
+        wx2 = W - wi["gap_east"]
+        wx1 = wx2 - wi["width"]
+        s.add(f'<rect x="{wx1:g}" y="{S - 3:g}" width="{wi["width"]:g}" height="6" fill="white" stroke="#333" stroke-width="0.6"/>')
+        s.line(wx1, S, wx2, S, "#333", 0.6)
+        label = f'Window {fmt(wi["width"])} wide'
+        if "sill_height" in wi:
+            label += f', sill {fmt(wi["sill_height"])} above floor'
+        s.text(wx2 - 2, S + 14, label, 5, "end", "#000")
+        s.hdim(wx2, W, S + 8, fmt(wi["gap_east"]), size=5, tick=2, above=False)
+
     # --- overall dimensions ---
     c = "#444"
     s.hdim(0, W, S + 20, f"{fmt(W)} ({ftin(W)})", size=8, tick=5, above=False, color=c)

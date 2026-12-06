@@ -122,3 +122,11 @@ from_furnace   = true   # runs north from the top of the furnace...
 stop_north     = 74.5   # ...and stops this far short of the main north wall
 note = "Duct, overhead, beside duct 1. Bottom is 74.5 in. above the floor."
 measured = true
+
+[[windows]]
+wall           = "south"
+gap_east       = 37.5   # east wall to the nearest edge of the window
+width          = 34
+sill_height    = 70     # floor to the bottom of the window (assumed; confirm)
+note = "Basement window. Height of the opening not measured yet. Too high to count as an egress window."
+measured = true
