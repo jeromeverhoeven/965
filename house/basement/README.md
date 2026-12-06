@@ -1,0 +1,26 @@
+# Basement (as it is now)
+
+![Basement plan](./basement.png)
+
+| File | What it is |
+|---|---|
+| [basement.toml](./basement.toml) | The measurements, in inches. **Edit this one.** |
+| [basement_draw.py](./basement_draw.py) | Draws the plan from the measurements |
+| [basement.svg](./basement.svg) | The drawing (made by the script; don't edit by hand) |
+| [basement.png](./basement.png) | An image of the drawing, for viewers that don't show SVG |
+
+## Changing the drawing
+
+1. Edit the numbers in `basement.toml`.
+2. From the top of the repo, run `python3 house/basement/basement_draw.py` (Python 3.11 or newer).
+3. To update the PNG, from the top of the repo run:
+   `google-chrome --headless=new --hide-scrollbars --force-device-scale-factor=2 --window-size=868,900 --screenshot=house/basement/basement.png house/basement/basement.svg`
+
+## Summary
+
+- Main room 254" × 295" (21'-2" × 24'-7"), plus a 116" × 50" bump-out under the kitchen (345" / 28'-9" total N-S)
+- Stairs: 36" opening in the west wall, at the north end
+- Furnace and water heater in the SW corner; electrical panel on the south wall
+- Sewer pipe 1 comes out of the west wall; sewer pipe 2 comes up through the floor near the east wall; floor drain between them
+
+Not measured yet: the stair run (drawn as 80") and how far the panel sticks out (drawn as 4").

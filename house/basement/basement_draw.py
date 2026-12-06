@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Draw the 965 basement plan from basement.toml.
 
-    python3 Appendix/basement_draw.py
+    python3 house/basement/basement_draw.py
 
-Reads Appendix/basement.toml and writes Appendix/basement.svg.
+Reads house/basement/basement.toml and writes house/basement/basement.svg.
 Only the Python standard library is needed (3.11+ for tomllib).
 Drawing units are inches; x runs east from the west wall, y runs south
 from the back (north) wall of the bump-out.

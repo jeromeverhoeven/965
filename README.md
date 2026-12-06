@@ -1,37 +1,41 @@
-# 965 Pilgrim Addition
-Define-Estimate-Design-Plan-Build
+# 965 Pilgrim
 
-Structure of repository for product development
+Everything about the house at 965 Pilgrim: how it is now, and every project that changes it.
 
-# Define:  The definition considerations for the project
-| Deliverable | Owner |
-|----|----|
-| [Requirements](./Define/Requirements.md) | [jerome v](https://github.com/jeromeverhoeven)|
+## Projects
 
-# Estimate: Concepts and cost estimates
-| Deliverable | Owner |
-|----|----|
-| [Giant new garage Estimate](./Estimate/Estimate-1.md) | TBD|
-| [Addition Estimate](./Estimate/Estimate-2.md) | TBD|
+| Project | What it is | Status |
+|---|---|---|
+| [Basement finish](./projects/basement-finish/README.md) | Finish and improve the basement | Idea: measured, goals not set yet |
+| [Expansion](./projects/expansion/README.md) | Add a 5th bedroom and an office: new garage vs. addition | On hold |
 
-#  Design: Pick a concept and design it
+Status steps: **Idea → Designing → Permitted → Building → Done**
 
-|Deliverable | Owner |
-|----|----|
-<br/>
+## The house as it is now
 
+| What | Where |
+|---|---|
+| Upper and lower floor plans | [house/floor-plans](./house/floor-plans/) |
+| Basement plan (measured) | [house/basement](./house/basement/README.md) |
 
-# Plan: Plan out the work to be done, the schedule, and the resources needed
-|Deliverable | Owner |
-|----|----|
-<br/>
+![Basement](./house/basement/basement.png)
 
-# Build 
-| Deliverable | Description | Owner |
-|-------------|-------------|-------|
-<br/>
+## How this repo is organized
 
-# Appendix
-| File | Description | Owner |
-|------|-------------|-------|
-| [Asset Template](./Appendix/asset-template.md) | Description of Asset | TBD |
+```
+house/        the house as it is today (shared by every project)
+projects/     one folder per project, all laid out the same way
+reference/    codes, zoning, manuals, warranties
+templates/    a blank project folder to copy when starting a new one
+archive/      old files that aren't about the house
+```
+
+**Starting a new project:** copy `templates/project/` to `projects/<project-name>/`, fill in its README, and add a row to the table above.
+
+**Finishing a project:** update the drawings in `house/` so they show the house as it is now, and set the project's status to Done.
+
+**File formats:** notes in Markdown (`.md`), lists and money in CSV (`.csv`, which opens in Excel or Google Sheets), measurements in TOML (`.toml`). They're all plain text, so git shows exactly what changed.
+
+## Reference
+
+- [Sun Prairie ETZ Chapter 6: Bulk Regulations](./reference/ETZ%20Chapter%206%20Bulk%20Regulations%20%28PDF%29_201411181342505009.pdf) (setbacks and lot rules)

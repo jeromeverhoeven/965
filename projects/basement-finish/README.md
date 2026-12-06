@@ -1,0 +1,51 @@
+# Basement finish
+
+**Status:** Idea  <!-- Idea → Designing → Permitted → Building → Done -->
+
+The basement has been measured: see [house/basement](../../house/basement/README.md). The next step is deciding what we want down here.
+
+![Basement as it is now](../../house/basement/basement.png)
+
+## Goals
+What should be true when this is done?
+
+- _To decide_
+
+## Must / Should / Could / Won't
+| # | Item | Details | Priority | Notes |
+|---|---|---|---|---|
+| 1 | | | | |
+
+## What we have to work around
+From the measured plan:
+
+- **Furnace and water heater** in the SW corner. They need room for service and replacement, and fresh air for burning fuel if they're gas.
+- **Electrical panel** on the south wall. Code requires a clear space in front of it, generally 30" wide and 36" deep, and it can't be put in a closet or bathroom.
+- **Sewer pipe 2** comes up through the floor near the east wall, with the **floor drain** close by. That corner is the easiest place for a bathroom or wet bar.
+- **Sewer pipe 1** comes out of the west wall and down to the floor.
+- **Stairs** come in through the west wall at the north end.
+
+## Decisions
+| Date | Decision | Why |
+|---|---|---|
+| 2026-12-06 | Measured the basement as it is now | Starting point for the design |
+
+## Open questions
+- What do we want the space for (family room, bedroom, office, bathroom, storage, workshop, laundry)?
+- Are there windows? Any bedroom needs an egress window.
+- Ceiling height, and where do the ducts and beams run?
+- Has the basement ever been wet? Is there a sump pump?
+- Where are the washer and dryer now, if they're down here?
+- Do it ourselves, hire it out, or a mix?
+- Budget?
+
+## Files
+| File | What it is |
+|---|---|
+| [existing/](./existing/) | Photos and measurements before work starts |
+| [design/](./design/) | Proposed drawings |
+| [materials.csv](./materials.csv) | What to buy |
+| [budget.csv](./budget.csv) | Estimated vs. actual cost |
+| [plan.md](./plan.md) | Steps, order, who, when |
+| [permits/](./permits/) | Applications, inspections, approvals |
+| [log.md](./log.md) | Dated notes as work happens |

@@ -1,8 +1,8 @@
 # 965 basement — measurements (the source of truth)
 #
 # Edit the numbers here, then regenerate the drawing:
-#     python3 Appendix/basement_draw.py
-# That rewrites Appendix/basement.svg from this file.
+#     python3 house/basement/basement_draw.py
+# That rewrites house/basement/basement.svg from this file.
 #
 # Units: inches. North is up. "gap_*" = clear distance from that wall to the
 # nearest edge of the item (the same way you'd measure with a tape).
