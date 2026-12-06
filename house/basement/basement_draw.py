@@ -92,6 +92,16 @@ def main():
     s.add('<polyline id="walls" points="' + " ".join(f"{x:g},{y:g}" for x, y in pts) +
           '" fill="none" stroke="#888" stroke-width="6" stroke-linejoin="miter"/>')
 
+    # --- main beam (overhead, runs N-S) ---
+    bm = d.get("beam")
+    if bm:
+        be = bx - bm["gap_west_of_bumpout"]   # east face of the beam
+        bmw = bm["width"]
+        s.add(f'<rect x="{be - bmw:g}" y="{bd:g}" width="{bmw:g}" height="{S - bd:g}" '
+              'fill="#f6efe4" stroke="#8a6d3b" stroke-width="0.6" stroke-dasharray="4 2"/>')
+        s.hdim(be, bx, bd + 12, fmt(bm["gap_west_of_bumpout"]), size=5, tick=2)
+        s.text(be - bmw - 3, bd + 70, f'Beam overhead, {fmt(bmw)} wide (N–S)', 6, "middle", "#8a6d3b", rotate=-90)
+
     # --- stairs (outside the west wall) ---
     run = st["run"]
     dash = "" if st.get("measured") and False else ' stroke-dasharray="4 3"'
@@ -104,7 +114,7 @@ def main():
     s.text(-run / 2, gap_bot + 22, f'opening {fmt(st["opening_width"])}', 6, "middle")
 
     # --- room labels ---
-    s.text(W / 2, (bd + S) / 2 + 5, "Basement", 16, "middle", "#000")
+    s.text(W / 4, (bd + S) / 2 - 35, "Basement", 16, "middle", "#000")
     s.text(bx + bw / 2, 30, "Bump-out", 9, "middle", "#000")
     s.text(bx + bw / 2, 40, "(under kitchen)", 6, "middle", "#666")
     s.text(bx / 2, bd - 10, "solid wall (under porch)", 8, "middle", "#666")

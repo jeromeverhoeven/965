@@ -78,3 +78,10 @@ gap_east       = 10
 gap_south      = 121
 note = "Water softener resin tank (the tall cylinder), just north of the brine tank."
 measured = true
+
+[beam]
+width          = 4.75
+gap_west_of_bumpout = 6  # bump-out's west wall to the east face of the beam, at the north wall
+runs           = "N-S, north wall to south wall, down the middle"
+note = "Wood beam, overhead; sits in a pocket in the north wall. Height and support posts not measured yet."
+measured = true
