@@ -16,34 +16,26 @@
 #          kind = "opening" (no door) or "bifold".
 # Windows: wall = "north" with y = 0 (bump-out) or 50 (main north wall); from/to in x; well_depth.
 
-title    = "BASEMENT SKETCH – Option B rev 2"
-subtitle = "Bedroom 5 + bathroom + closets · egress in the bump-out's north wall"
+title    = "BASEMENT SKETCH – Option B rev 3"
+subtitle = "Bedroom entered from the laundry side · bath and walk-in closet open only off the bedroom"
 
 [[rooms]]
 name = "BEDROOM 5"
-poly = [[129.6, 50], [176, 50], [176, 0], [254, 0], [254, 146], [129.6, 146]]
+poly = [[129.6, 50], [138, 50], [138, 0], [254, 0], [254, 146], [129.6, 146]]
 label_at = [212, 129]
-
-[[rooms]]
-name = "Closet"
-rect = [138, 0, 176, 50]
-size = 9
 
 [[rooms]]
 name = "BATH"
 rect = [170, 146, 254, 210]
-label_at = [203, 160]
-
-[[rooms]]
-name = "HALL"
-rect = [129.6, 146, 170, 210]
-size = 9
-show_size = false
+label_at = [183, 162]
+size = 10
 
 [[rooms]]
 name = "WALK-IN CLOSET"
-rect = [129.6, 210, 224, 292]
+poly = [[129.6, 146], [170, 146], [170, 210], [224, 210], [224, 292], [129.6, 292]]
+label_at = [177, 252]
 size = 11
+note = "plus the 3'-4\" wide entry off the bedroom"
 
 [[rooms]]
 name = "STORAGE / MECH."
@@ -53,35 +45,27 @@ size = 10
 note = "panel · softener · window"
 
 [[doors]]
-name = "Hall entry from the stairs side"
-wall = "v"
-at   = 129.6
-from = 152
-to   = 184
-kind = "opening"
-
-[[doors]]
-name  = "Bedroom"
-wall  = "h"
-at    = 146
-from  = 134
-to    = 166
-swing = "n"
-
-[[doors]]
-name  = "Bathroom"
+name  = "Bedroom, from the laundry / unfinished side"
 wall  = "v"
-at    = 170
-from  = 148.5
-to    = 176.5
+at    = 129.6
+from  = 100
+to    = 132
 swing = "e"
 
 [[doors]]
-name  = "Walk-in closet"
+name  = "Bathroom, from the bedroom only"
 wall  = "h"
-at    = 210
-from  = 134
-to    = 166
+at    = 146
+from  = 200
+to    = 228
+swing = "s"
+
+[[doors]]
+name  = "Walk-in closet, from the bedroom only"
+wall  = "h"
+at    = 146
+from  = 136
+to    = 164
 swing = "s"
 
 [[doors]]
@@ -91,15 +75,6 @@ at    = 129.6
 from  = 305
 to    = 337
 swing = "w"
-
-[[doors]]
-name  = "Bedroom closet"
-wall  = "h"
-at    = 50
-from  = 140
-to    = 174
-kind  = "bifold"
-swing = "s"
 
 [[windows]]
 wall = "north"
