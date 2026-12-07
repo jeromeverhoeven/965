@@ -1,11 +1,11 @@
 category,estimate_low,estimate_high,actual,notes
-Permits and plans,500,1500,,Option B. Rough typical ranges assuming you do the finishing work; get local quotes
-Egress window (cut wall + window + well + cover),4000,8000,,Hired out. Needed for bedroom 5
+Permits and plans,500,1500,,Option B rev 2. Rough typical ranges assuming you do the finishing work; get local quotes
+Egress window (cut wall + window + well + cover),4000,8000,,Hired out. Needed for bedroom 5; goes in the bump-out's north wall
 Bathroom plumbing rough-in (slab cut + drains + vent),3000,6000,,Hired out. Can be done now and the bathroom finished later
 Bathroom fixtures and finishes,2500,5000,,"Toilet, vanity, tub/shower, fan, flooring; DIY install"
 "Framing, insulation, drywall, paint",3000,5000,,DIY materials for about 290 sq ft of finished space
 Electrical,2500,5000,,"Circuits, outlets, lights, smoke/CO alarms, bath fan; likely hired"
-HVAC branches to new rooms,500,1500,,Supply and return to bedroom and office
+HVAC branches to new rooms,500,1500,,Supply and return to bedroom and bathroom
 Flooring (vinyl plank),1000,2000,,DIY
 "Doors, closet and trim",1000,2000,,DIY
 Contingency (about 10-15%),1800,5400,,

@@ -109,8 +109,9 @@ def draw_proposed(s, d, W, S, bd, bx):
         if k == "bed":
             x, y, w, h = f["rect"]
             s.add(f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" fill="#f4f4f4" stroke="#999" stroke-width="0.5"/>')
+            hx = x + w - 10 if f.get("head") == "east" else x + 2
             for py in (y + 3, y + h / 2 + 2):
-                s.add(f'<rect x="{x + 2:g}" y="{py:g}" width="8" height="{h / 2 - 5:g}" fill="white" stroke="#999" stroke-width="0.4"/>')
+                s.add(f'<rect x="{hx:g}" y="{py:g}" width="8" height="{h / 2 - 5:g}" fill="white" stroke="#999" stroke-width="0.4"/>')
             label(x + w / 2 + 4, y + h / 2 + 2, f.get("label", "Bed"), 5, fill="#777")
         elif k == "shower":
             x, y, w, h = f["rect"]
@@ -140,6 +141,24 @@ def draw_proposed(s, d, W, S, bd, bx):
             s.line(W, a, W, b, g, 0.8)
             label(W + 3 + dep / 2, b + 13, "NEW egress", 5)
             label(W + 3 + dep / 2, b + 19, "window + well", 5)
+        elif k == "egress_north":    # in a north wall at y = f["y"], from x a to b
+            a, b, yw = f["from"], f["to"], f.get("y", 0)
+            dep = f.get("well_depth", 24)
+            s.add(f'<rect x="{a - 6:g}" y="{yw - 3 - dep:g}" width="{b - a + 12:g}" height="{dep:g}" fill="none" stroke="{g}" stroke-width="0.6" stroke-dasharray="3 2"/>')
+            s.add(f'<rect x="{a:g}" y="{yw - 3:g}" width="{b - a:g}" height="6" fill="white" stroke="{g}" stroke-width="0.8"/>')
+            s.line(a, yw, b, yw, g, 0.8)
+            label(a - 10, yw - 3 - dep / 2, "NEW egress", 5, anchor="end")
+            label(a - 10, yw - 3 - dep / 2 + 6, "window + well", 5, anchor="end")
+        elif k == "shelves":
+            x, y, w, h = f["rect"]
+            s.add(f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" fill="#eef5ee" stroke="{g}" stroke-width="0.4"/>')
+            if w >= h:
+                s.line(x, y + h / 2, x + w, y + h / 2, g, 0.3)
+            else:
+                s.line(x + w / 2, y, x + w / 2, y + h, g, 0.3)
+            if "label" in f:
+                label(x + w / 2, y + h / 2 + 1.8, f["label"], 4.5, fill="#555",
+                      rotate=None if w >= h else -90)
         elif k == "closet_doors":
             x1, x2, y = f["x1"], f["x2"], f["y"]
             s.line(x1, y - 1, (x1 + x2) / 2 + 2, y - 1, g, 0.8)
@@ -418,7 +437,7 @@ def main():
     s.vdim(-run - 15, bd, S, f"{fmt(L - bd)} ({ftin(L - bd)})", size=8, tick=5, color=c, force=True)
     s.line(-run - 10, bd, -run, bd, "#999", 0.4, "2 2", force=True)
     s.line(-run - 10, S, -3, S, "#999", 0.4, "2 2", force=True)
-    s.hdim(bx, W, -20, f"{fmt(bw)} ({ftin(bw)})", size=8, tick=5, color=c, force=True)
+    s.hdim(bx, W, -45 if s.quiet else -20, f"{fmt(bw)} ({ftin(bw)})", size=8, tick=5, color=c, force=True)
     s.vdim(bx - 13, 0, bd, fmt(bd), size=8, tick=5, color=c, force=True)
 
     draw_proposed(s, d, W, S, bd, bx)
@@ -435,7 +454,7 @@ def main():
           '<text x="0" y="14" font-size="9" text-anchor="middle">N</text></g>')
 
     # --- write ---
-    x0, y0 = -run - 50, -50
+    x0, y0 = -run - 50, (-62 if s.quiet else -50)
     vw, vh = W + (75 if s.quiet else 50) - x0, S + (85 if s.quiet else 55) - y0
     header = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'

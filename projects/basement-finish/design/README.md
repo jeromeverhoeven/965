@@ -20,4 +20,4 @@ Every option starts from the existing-conditions plan saved in git as the tag **
 
 | Option | Idea | Status |
 |---|---|---|
-| [Option B](./option-b/README.md) | Bedroom 5 + bathroom + office in the east half; the west half stays utility | First sketch |
+| [Option B](./option-b/README.md) | Bedroom 5 + bathroom + closets in the east half; egress window in the bump-out's north wall; the west half stays utility | Rev 2 |

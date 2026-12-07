@@ -38,6 +38,7 @@ From the measured plan:
 |---|---|---|
 | 2026-12-06 | Measured the basement as it is now | Starting point for the design |
 | 2026-12-07 | Started design with Option B (bedroom 5 + bath + office); target budget about $20,000 | Meets the bedroom-5 and office requirements inside the existing house |
+| 2026-12-07 | Option B rev 2: egress window in the bump-out's north wall; no office, plenty of closet plus a bathroom | The east wall is against the garage; an office isn't needed in the basement |
 | 2026-12-06 | Froze the measured plan as the baseline (tag `basement-existing-2026-12-06`) | Every design option starts from the same, unchanging existing-conditions drawing |
 
 ## Open questions
