@@ -127,11 +127,12 @@ class Sketch:
         px1 = W - ep["gap_east"] - ep["width"]
         self.rect(px1, L - ep.get("depth", 4), px1 + ep["width"], L, fill="#ffcc80", stroke="#e65100")
         self.text(px1 + ep["width"] / 2, L - 12, "Panel", 8, "#bf360c", halo=True)
+        hidden = set(self.lay.get("hide_existing", []))
         for key, lbl in (("brine_tank", ""), ("softener_tank", "")):
-            t = b.get(key)
+            t = None if key in hidden else b.get(key)
             if t:
                 self.circle(W - t["gap_east"] - t["diameter"] / 2, L - t["gap_south"] - t["diameter"] / 2, t["diameter"], fill="#e3f2fd")
-        if "brine_tank" in b:
+        if "brine_tank" in b and "brine_tank" not in hidden:
             t = b["brine_tank"]
             self.text(W - t["gap_east"] - t["diameter"] / 2, L - t["gap_south"] + 6, "Softener", 8, "#1565c0", halo=True)
         for key in ("sewer_pipe_1", "sewer_pipe_2"):
@@ -176,11 +177,11 @@ class Sketch:
         for it in self.lay.get("items", []):
             if "rect" in it:
                 x1, y1, x2, y2 = it["rect"]
-                self.rect(x1, y1, x2, y2, fill="#fff", stroke="#666", sw=1.2)
+                self.rect(x1, y1, x2, y2, fill=it.get("fill", "#fff"), stroke="#666", sw=1.2)
                 cx, cy = (x1 + x2) / 2, (y1 + y2) / 2
             else:
                 cx, cy = it["center"]
-                self.circle(cx, cy, it["diameter"], fill="#fff", stroke="#666")
+                self.circle(cx, cy, it["diameter"], fill=it.get("fill", "#fff"), stroke="#666")
             if it.get("label"):
                 rot = -90 if "rect" in it and (it["rect"][3] - it["rect"][1]) > 1.6 * (it["rect"][2] - it["rect"][0]) else None
                 self.text(cx, cy, it["label"], it.get("size", 8), "#444", rotate=rot)

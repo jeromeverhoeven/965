@@ -16,10 +16,15 @@
 # Doors:   wall = "v" (runs N-S at x = at) or "h" (runs E-W at y = at); from/to along the wall.
 #          swing = "n" / "s" / "e" / "w" (side it opens into); hinge = "start" or "end";
 #          kind = "opening" (no door) or "bifold".
+# Existing things can be left out of a sketch (they stay in the baseline):
+#          hide_existing = ["brine_tank", "softener_tank"]
+# Items take an optional fill = "#hex".
 # Windows: wall = "north" with y = 0 (bump-out) or 50 (main north wall); from/to in x; well_depth.
 
-title    = "BASEMENT SKETCH – Option B rev 8"
-subtitle = "Storage wall in front of the sewer pipe · shower over the floor drain · toilet on the new wall"
+hide_existing = ["brine_tank", "softener_tank"]   # softener moved west (see items)
+
+title    = "BASEMENT SKETCH – Option B rev 9"
+subtitle = "Softener moved west, by the water main · east side: linen closet + bigger walk-in"
 
 [[rooms]]
 name = "BEDROOM 5"
@@ -28,16 +33,24 @@ label_at = [200, 130]
 
 [[rooms]]
 name = "BATH + WALK-IN CLOSET"
-rect = [91, 146, 224, 292]
+poly = [[91, 146], [224, 146], [224, 240], [254, 240], [254, 292], [91, 292]]
 label_at = [166, 252]
 size = 11
 
 [[rooms]]
+name = "Linen"
+rect = [224, 146, 254, 240]
+label_at = [239, 205]
+size = 8
+show_size = false
+note = "pipe access"
+
+[[rooms]]
 name = "STORAGE / MECH."
-poly = [[91, 292], [224, 292], [224, 146], [254, 146], [254, 345], [91, 345]]
-label_at = [160, 312]
+rect = [91, 292, 254, 345]
+label_at = [200, 312]
 size = 10
-note = "panel · softener · sewer pipe · window"
+note = "electrical panel · window"
 
 [[doors]]
 name  = "Bedroom, from the laundry / unfinished side"
@@ -54,6 +67,15 @@ at    = 146
 from  = 95
 to    = 125
 kind  = "opening"
+
+[[doors]]
+name  = "Linen closet, from the bath + closet"
+wall  = "h"
+at    = 240
+from  = 227
+to    = 251
+swing = "s"
+hinge = "end"
 
 [[doors]]
 name  = "Storage, from the unfinished side"
@@ -99,8 +121,25 @@ rect  = [93.5, 176, 117.5, 290]
 
 [[items]]
 label = "hang + shelves"
-rect  = [117.5, 266, 190, 290]
+rect  = [117.5, 266, 222, 290]
 
 [[items]]
 label = "King bed 76 × 80"
 rect  = [174, 40, 254, 116]
+
+# Water softener, moved next to the water main on the west wall
+[[items]]
+center   = [10, 230]
+diameter = 8
+fill     = "#e3f2fd"
+
+[[items]]
+center   = [12, 251]
+diameter = 18.5
+fill     = "#e3f2fd"
+
+[[labels]]
+text  = "Softener (moved)"
+at    = [38, 243]
+size  = 8
+color = "#1565c0"
