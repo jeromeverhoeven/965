@@ -1,0 +1,135 @@
+# Basement layout sketch: quick to change, quick to redraw.
+#
+#   python3 projects/basement-finish/design/sketch/sketch.py --png
+#
+# Existing things come from the frozen baseline (house/basement/basement.toml).
+# Only the layout lives here. Units are inches:
+#   x = inches east of the west wall (east wall x = 254)
+#   y = inches south of the bump-out's back wall (main north wall y = 50, south wall y = 345)
+# Handy lines: beam centerline x = 129.6 · bump-out west wall x = 138
+#
+# Rooms:   rect = [x1, y1, x2, y2]  or  poly = [[x, y], ...] for L-shapes.
+#          Size and square feet are printed for you (centerline sizes).
+#          Optional: label_at = [x, y], size = 12, note = "...", color = "#hex", show_size = false
+# Doors:   wall = "v" (runs N-S at x = at) or "h" (runs E-W at y = at); from/to along the wall.
+#          swing = "n" / "s" / "e" / "w" (side it opens into); hinge = "start" or "end";
+#          kind = "opening" (no door) or "bifold".
+# Windows: wall = "north" with y = 0 (bump-out) or 50 (main north wall); from/to in x; well_depth.
+
+title    = "BASEMENT SKETCH – Option B rev 2"
+subtitle = "Bedroom 5 + bathroom + closets · egress in the bump-out's north wall"
+
+[[rooms]]
+name = "BEDROOM 5"
+poly = [[129.6, 50], [176, 50], [176, 0], [254, 0], [254, 146], [129.6, 146]]
+label_at = [212, 129]
+
+[[rooms]]
+name = "Closet"
+rect = [138, 0, 176, 50]
+size = 9
+
+[[rooms]]
+name = "BATH"
+rect = [170, 146, 254, 210]
+label_at = [203, 160]
+
+[[rooms]]
+name = "HALL"
+rect = [129.6, 146, 170, 210]
+size = 9
+show_size = false
+
+[[rooms]]
+name = "WALK-IN CLOSET"
+rect = [129.6, 210, 224, 292]
+size = 11
+
+[[rooms]]
+name = "STORAGE / MECH."
+poly = [[129.6, 292], [224, 292], [224, 210], [254, 210], [254, 345], [129.6, 345]]
+label_at = [200, 310]
+size = 10
+note = "panel · softener · window"
+
+[[doors]]
+name = "Hall entry from the stairs side"
+wall = "v"
+at   = 129.6
+from = 152
+to   = 184
+kind = "opening"
+
+[[doors]]
+name  = "Bedroom"
+wall  = "h"
+at    = 146
+from  = 134
+to    = 166
+swing = "n"
+
+[[doors]]
+name  = "Bathroom"
+wall  = "v"
+at    = 170
+from  = 148.5
+to    = 176.5
+swing = "e"
+
+[[doors]]
+name  = "Walk-in closet"
+wall  = "h"
+at    = 210
+from  = 134
+to    = 166
+swing = "s"
+
+[[doors]]
+name  = "Storage, from the unfinished side"
+wall  = "v"
+at    = 129.6
+from  = 305
+to    = 337
+swing = "w"
+
+[[doors]]
+name  = "Bedroom closet"
+wall  = "h"
+at    = 50
+from  = 140
+to    = 174
+kind  = "bifold"
+swing = "s"
+
+[[windows]]
+wall = "north"
+y    = 0
+from = 196
+to   = 232
+well_depth = 24
+label = "Egress window"
+
+[[labels]]
+text   = "UNFINISHED · utility · storage · laundry"
+at     = [108, 200]
+rotate = -90
+color  = "#888"
+
+# Simple boxes for fixtures and furniture: rect = [x1, y1, x2, y2] or center + diameter.
+[[items]]
+label = "Tub / shower"
+rect  = [172.5, 178, 232.5, 208]
+
+[[items]]
+label = "Toilet"
+rect  = [234, 152, 252, 172]
+size  = 7
+
+[[items]]
+label = "Vanity"
+rect  = [233, 184, 252, 207]
+size  = 7
+
+[[items]]
+label = "Queen bed"
+rect  = [174, 56, 254, 116]

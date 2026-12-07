@@ -16,6 +16,10 @@ Every option starts from the existing-conditions plan saved in git as the tag **
 - Each option folder has a short `README.md`: what it adds, what it costs roughly, and its pros and cons.
 - When an option is picked, record the decision and why in the [project README](../README.md).
 
+## Quick sketch
+
+For trying out layout changes fast, use the [layout sketch](./sketch/README.md): rooms are boxes in one short file, and sizes and square feet are worked out for you. When a layout settles, turn it into a full option drawing.
+
 ## Options
 
 | Option | Idea | Status |
