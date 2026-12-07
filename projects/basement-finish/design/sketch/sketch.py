@@ -133,7 +133,7 @@ class Sketch:
                 self.circle(W - t["gap_east"] - t["diameter"] / 2, L - t["gap_south"] - t["diameter"] / 2, t["diameter"], fill="#e3f2fd")
         if "brine_tank" in b:
             t = b["brine_tank"]
-            self.text(W - t["gap_east"] - t["diameter"] - 3, L - t["gap_south"] - t["diameter"] / 2, "Softener", 8, "#1565c0", anchor="end", halo=True)
+            self.text(W - t["gap_east"] - t["diameter"] / 2, L - t["gap_south"] + 6, "Softener", 8, "#1565c0", halo=True)
         for key in ("sewer_pipe_1", "sewer_pipe_2"):
             t = b.get(key)
             if t:

@@ -18,25 +18,18 @@
 #          kind = "opening" (no door) or "bifold".
 # Windows: wall = "north" with y = 0 (bump-out) or 50 (main north wall); from/to in x; well_depth.
 
-title    = "BASEMENT SKETCH – Option B rev 4"
-subtitle = "West wall moved over against the big duct · bath and walk-in closet open only off the bedroom"
+title    = "BASEMENT SKETCH – Option B rev 5"
+subtitle = "Bath and walk-in closet are one space, off the bedroom · vanity moved off the sewer pipe"
 
 [[rooms]]
 name = "BEDROOM 5"
 poly = [[91, 50], [138, 50], [138, 0], [254, 0], [254, 146], [91, 146]]
-label_at = [212, 129]
+label_at = [200, 130]
 
 [[rooms]]
-name = "BATH"
-rect = [170, 146, 254, 210]
-label_at = [185, 162]
-show_dims = false
-size = 10
-
-[[rooms]]
-name = "WALK-IN CLOSET"
-poly = [[91, 146], [170, 146], [170, 210], [224, 210], [224, 292], [91, 292]]
-label_at = [170, 262]
+name = "BATH + WALK-IN CLOSET"
+poly = [[91, 146], [254, 146], [254, 210], [224, 210], [224, 292], [91, 292]]
+label_at = [160, 236]
 size = 11
 
 [[rooms]]
@@ -55,19 +48,12 @@ to    = 132
 swing = "e"
 
 [[doors]]
-name  = "Bathroom, from the bedroom only"
+name  = "Bath + closet, from the bedroom only"
 wall  = "h"
 at    = 146
-from  = 200
+from  = 196
 to    = 228
-swing = "s"
-
-[[doors]]
-name  = "Walk-in closet, from the bedroom only"
-wall  = "h"
-at    = 146
-from  = 136
-to    = 164
+hinge = "end"
 swing = "s"
 
 [[doors]]
@@ -94,19 +80,28 @@ color  = "#888"
 
 # Simple boxes for fixtures and furniture: rect = [x1, y1, x2, y2] or center + diameter.
 [[items]]
-label = "Tub / shower"
-rect  = [172.5, 178, 232.5, 208]
-
-[[items]]
 label = "Toilet"
-rect  = [234, 152, 252, 172]
+rect  = [234, 150, 252, 170]
 size  = 7
 
 [[items]]
-label = "Vanity"
-rect  = [233, 184, 252, 207]
+label = "Vanity 36\""
+rect  = [134, 148, 170, 169]
 size  = 7
 
 [[items]]
-label = "Queen bed"
-rect  = [174, 56, 254, 116]
+label = "Tub / shower 60 × 30"
+rect  = [194, 212, 224, 272]
+size  = 7
+
+[[items]]
+label = "hang + shelves"
+rect  = [93.5, 176, 117.5, 290]
+
+[[items]]
+label = "hang + shelves"
+rect  = [117.5, 266, 190, 290]
+
+[[items]]
+label = "King bed 76 × 80"
+rect  = [174, 40, 254, 116]
