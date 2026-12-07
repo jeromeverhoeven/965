@@ -47,6 +47,12 @@
 <text x="663.6" y="279.2" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">King bed 76 × 80</text>
 <circle cx="174.0" cy="644.0" r="9.6" fill="#e3f2fd" stroke="#666" stroke-width="1"/>
 <circle cx="178.8" cy="694.4" r="22.2" fill="#e3f2fd" stroke="#666" stroke-width="1"/>
+<rect x="151.2" y="356.0" width="72.0" height="64.8" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="187.2" y="388.4" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Dryer</text>
+<rect x="151.2" y="425.6" width="72.0" height="64.8" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="187.2" y="458.0" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Washer</text>
+<rect x="151.2" y="524.0" width="52.8" height="57.6" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="177.6" y="552.8" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Sink</text>
 <rect x="361.2" y="332.0" width="14.4" height="76.8" fill="#fff" stroke="none" stroke-width="1" />
 <path d="M445.2,332.0 A76.8,76.8 0 0 1 368.4,408.8" fill="none" stroke="#2e7d32" stroke-width="0.8" stroke-dasharray="3 2"/>
 <line x1="368.4" y1="332.0" x2="445.2" y2="332.0" stroke="#2e7d32" stroke-width="2"/>
@@ -69,10 +75,10 @@
 <text x="630.0" y="833.8" font-size="10" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">STORAGE / MECH.</text>
 <text x="630.0" y="848.8" font-size="9" fill="#33691e" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">11&#x27;-7&quot; × 4&#x27;-5&quot; · 51 sq ft</text>
 <text x="630.0" y="860.8" font-size="8" fill="#555" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">electrical panel · window</text>
-<text x="226.8" y="548.0" font-size="10" fill="#888" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 226.8 548.0)" stroke="#fff" stroke-width="3" paint-order="stroke">UNFINISHED · utility · storage · laundry</text>
+<text x="246.0" y="504.8" font-size="10" fill="#888" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 246.0 504.8)" stroke="#fff" stroke-width="3" paint-order="stroke">UNFINISHED · utility · storage · laundry</text>
 <text x="241.2" y="675.2" font-size="8" fill="#1565c0" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Softener (moved)</text>
-<text x="150.0" y="18.0" font-size="18" fill="#222" font-weight="bold" text-anchor="start" dominant-baseline="middle">BASEMENT SKETCH – Option B rev 10</text>
-<text x="150.0" y="40.0" font-size="11" fill="#555" font-weight="normal" text-anchor="start" dominant-baseline="middle">Wall jogs east by the furnace for ~36&quot; clearance · softener moved west, by the water main</text>
+<text x="150.0" y="18.0" font-size="18" fill="#222" font-weight="bold" text-anchor="start" dominant-baseline="middle">BASEMENT SKETCH – Option B rev 11</text>
+<text x="150.0" y="40.0" font-size="11" fill="#555" font-weight="normal" text-anchor="start" dominant-baseline="middle">Laundry + utility sink on the west wall · softener by the water main · furnace clearance</text>
 <line x1="150.0" y1="977.6" x2="265.2" y2="977.6" stroke="#333" stroke-width="2"/>
 <line x1="150.0" y1="973.6" x2="150.0" y2="981.6" stroke="#333"/>
 <line x1="178.8" y1="973.6" x2="178.8" y2="981.6" stroke="#333"/>

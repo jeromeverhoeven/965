@@ -23,8 +23,8 @@
 
 hide_existing = ["brine_tank", "softener_tank"]   # softener moved west (see items)
 
-title    = "BASEMENT SKETCH – Option B rev 10"
-subtitle = "Wall jogs east by the furnace for ~36\" clearance · softener moved west, by the water main"
+title    = "BASEMENT SKETCH – Option B rev 11"
+subtitle = "Laundry + utility sink on the west wall · softener by the water main · furnace clearance"
 
 [[rooms]]
 name = "BEDROOM 5"
@@ -95,7 +95,7 @@ label = "Egress window"
 
 [[labels]]
 text   = "UNFINISHED · utility · storage · laundry"
-at     = [32, 190]
+at     = [40, 172]
 rotate = -90
 color  = "#888"
 
@@ -143,3 +143,21 @@ text  = "Softener (moved)"
 at    = [38, 243]
 size  = 8
 color = "#1565c0"
+
+# Laundry on the west wall: dryer nearest the stairs, washer, then the
+# utility sink by sewer pipe 1 (shared drain with the washer and softener)
+[[items]]
+label = "Dryer"
+rect  = [0.5, 110, 30.5, 137]
+fill  = "#f5f5f5"
+
+[[items]]
+label = "Washer"
+rect  = [0.5, 139, 30.5, 166]
+fill  = "#f5f5f5"
+
+[[items]]
+label = "Sink"
+rect  = [0.5, 180, 22.5, 204]
+size  = 7
+fill  = "#f5f5f5"
