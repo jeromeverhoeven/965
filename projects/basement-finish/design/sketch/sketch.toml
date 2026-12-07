@@ -18,8 +18,8 @@
 #          kind = "opening" (no door) or "bifold".
 # Windows: wall = "north" with y = 0 (bump-out) or 50 (main north wall); from/to in x; well_depth.
 
-title    = "BASEMENT SKETCH – Option B rev 7"
-subtitle = "Shower over the existing floor drain · toilet by the sewer pipe · open entry from the bedroom"
+title    = "BASEMENT SKETCH – Option B rev 8"
+subtitle = "Storage wall in front of the sewer pipe · shower over the floor drain · toilet on the new wall"
 
 [[rooms]]
 name = "BEDROOM 5"
@@ -28,16 +28,16 @@ label_at = [200, 130]
 
 [[rooms]]
 name = "BATH + WALK-IN CLOSET"
-poly = [[91, 146], [254, 146], [254, 210], [224, 210], [224, 292], [91, 292]]
-label_at = [160, 236]
+rect = [91, 146, 224, 292]
+label_at = [166, 252]
 size = 11
 
 [[rooms]]
 name = "STORAGE / MECH."
-poly = [[91, 292], [224, 292], [224, 210], [254, 210], [254, 345], [91, 345]]
+poly = [[91, 292], [224, 292], [224, 146], [254, 146], [254, 345], [91, 345]]
 label_at = [160, 312]
 size = 10
-note = "panel · softener · window"
+note = "panel · softener · sewer pipe · window"
 
 [[doors]]
 name  = "Bedroom, from the laundry / unfinished side"
@@ -79,8 +79,8 @@ color  = "#888"
 
 # Simple boxes for fixtures and furniture: rect = [x1, y1, x2, y2] or center + diameter.
 [[items]]
-label = "Toilet (tank east)"
-rect  = [212, 186, 240, 206]
+label = "Toilet"
+rect  = [196, 214, 224, 234]
 size  = 7
 
 [[items]]
@@ -89,8 +89,8 @@ rect  = [134, 148, 170, 169]
 size  = 7
 
 [[items]]
-label = "Shower 60 × 36 · uses the floor drain"
-rect  = [174, 148, 234, 184]
+label = "Shower 36 × 60 · uses the floor drain"
+rect  = [188, 148, 224, 208]
 size  = 7
 
 [[items]]
