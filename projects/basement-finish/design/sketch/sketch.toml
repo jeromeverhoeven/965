@@ -23,8 +23,8 @@
 
 hide_existing = ["brine_tank", "softener_tank"]   # softener moved west (see items)
 
-title    = "BASEMENT SKETCH – Option B rev 9"
-subtitle = "Softener moved west, by the water main · east side: linen closet + bigger walk-in"
+title    = "BASEMENT SKETCH – Option B rev 10"
+subtitle = "Wall jogs east by the furnace for ~36\" clearance · softener moved west, by the water main"
 
 [[rooms]]
 name = "BEDROOM 5"
@@ -33,7 +33,7 @@ label_at = [200, 130]
 
 [[rooms]]
 name = "BATH + WALK-IN CLOSET"
-poly = [[91, 146], [224, 146], [224, 240], [254, 240], [254, 292], [91, 292]]
+poly = [[91, 146], [224, 146], [224, 240], [254, 240], [254, 292], [115, 292], [115, 262], [91, 262]]
 label_at = [166, 252]
 size = 11
 
@@ -47,7 +47,7 @@ note = "pipe access"
 
 [[rooms]]
 name = "STORAGE / MECH."
-rect = [91, 292, 254, 345]
+rect = [115, 292, 254, 345]
 label_at = [200, 312]
 size = 10
 note = "electrical panel · window"
@@ -80,7 +80,7 @@ hinge = "end"
 [[doors]]
 name  = "Storage, from the unfinished side"
 wall  = "v"
-at    = 91
+at    = 115
 from  = 305
 to    = 337
 swing = "e"
@@ -117,7 +117,7 @@ size  = 7
 
 [[items]]
 label = "hang + shelves"
-rect  = [93.5, 176, 117.5, 290]
+rect  = [93.5, 176, 117.5, 260]
 
 [[items]]
 label = "hang + shelves"
