@@ -1,0 +1,136 @@
+# 965 basement — measurements (the source of truth)
+#
+# Edit the numbers here, then regenerate the drawing:
+#     python3 house/basement/basement_draw.py
+# That rewrites house/basement/basement.svg from this file.
+#
+# Units: inches. North is up. "gap_*" = clear distance from that wall to the
+# nearest edge of the item (the same way you'd measure with a tape).
+# measured = true means taped on site; false means guessed / placeholder.
+
+[drawing]
+title    = "BASEMENT: EXISTING CONDITIONS"
+subtitle = "965 Pilgrim · as measured Dec 2026 · the baseline, not a proposal"
+
+[outline]
+length_total   = 345    # N-S, south wall to back of bump-out
+width          = 254    # E-W
+bumpout_depth  = 50     # how far the bump-out sticks out north
+bumpout_width  = 116    # flush with the NE corner
+note = "Bump-out is under the kitchen, toward the front window. Rest of the north wall is solid (under the porch)."
+measured = true
+
+[ceiling]
+joist_height   = 86     # floor to the bottom of the floor joists (bare concrete floor)
+note = "No finished ceiling. The main beam hangs 9 in. below the joists (bottom at 77 in.)."
+measured = true
+
+[stairs]
+wall           = "west"
+opening_width  = 36     # along the west wall, starting right at the north wall
+gap_north      = 0
+run            = 80     # how far the stairs go out past the wall (not measured)
+note = "Outside the basement; go up through the west wall to the first floor."
+measured = true          # opening measured; run is a guess
+
+[furnace]
+width_ew       = 45
+depth_ns       = 28.5
+gap_west       = 31.5
+gap_south      = 40.5
+measured = true
+
+[water_heater]
+diameter       = 20     # "about"
+gap_west       = 6.5
+gap_south      = 45
+measured = true
+
+[electrical_panel]
+wall           = "south"
+width          = 12.5
+gap_east       = 76.5
+depth          = 4      # how far it sticks out (not measured)
+measured = true
+
+[sewer_pipe_1]
+diameter       = 4
+gap_west       = 6      # wall to back of pipe
+gap_south      = 127.5
+note = "Comes out of the west wall, then down to the floor."
+measured = true
+
+[sewer_pipe_2]
+diameter       = 4
+gap_east       = 9      # wall to back of pipe
+gap_south      = 164
+note = "Comes up through the floor. Measured 162 from south and 175 from north; split the 4-inch difference."
+measured = true
+
+[floor_drain]
+diameter       = 5.5
+gap_east       = 56
+gap_north      = 164.5  # from the back wall of the bump-out
+note = "Between the two sewer pipes; they connect under the floor."
+measured = true
+
+[brine_tank]
+diameter       = 18.5
+gap_east       = 2.5
+gap_south      = 101
+note = "Water softener brine tank (the salt tank)."
+measured = true
+
+[softener_tank]
+diameter       = 8
+gap_east       = 10
+gap_south      = 121
+note = "Water softener resin tank (the tall cylinder), just north of the brine tank."
+measured = true
+
+[beam]
+width          = 4.75
+gap_west_of_bumpout = 6  # bump-out's west wall to the east face of the beam, at the north wall
+bottom_height  = 77     # floor to the bottom of the beam
+runs           = "N-S, north wall to south wall, down the middle"
+note = "Wood beam, overhead; sits in a pocket in the north wall. Bottom is 77 in. above the floor. Two steel posts under it (see beam.posts)."
+measured = true
+
+[[beam.posts]]
+diameter       = 3
+center_south   = 103.5  # south wall to the center of the post
+note = "Steel post under the beam."
+measured = true
+
+[[beam.posts]]
+diameter       = 3
+center_north   = 91     # main north wall (not the bump-out) to the center of the post
+note = "Steel post under the beam."
+measured = true
+
+[[ducts]]
+direction      = "N-S"
+gap_west       = 49     # west wall to the west edge of the duct
+width          = 13.5
+bottom_height  = 74.5   # floor to the bottom of the duct
+from_furnace   = true   # runs from the top of the furnace to the north wall
+note = "Main duct, overhead. Bottom is 74.5 in. above the floor."
+measured = true
+
+[[ducts]]
+direction      = "N-S"
+gap_west       = 63.5   # west wall to the west edge of the duct
+width          = 25
+bottom_height  = 74.5   # floor to the bottom of the duct
+from_furnace   = true   # runs north from the top of the furnace...
+stop_north     = 74.5   # ...and stops this far short of the main north wall
+note = "Duct, overhead, beside duct 1. Bottom is 74.5 in. above the floor."
+measured = true
+
+[[windows]]
+wall           = "south"
+gap_east       = 37.5   # east wall to the nearest edge of the window
+width          = 34
+sill_height    = 70     # floor to the bottom of the window (assumed; confirm)
+note = "Basement window. Height of the opening not measured yet. Too high to count as an egress window."
+measured = true

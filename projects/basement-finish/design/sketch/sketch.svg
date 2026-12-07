@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="1000" viewBox="0 0 820 1000" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<clipPath id="inside"><polygon points="150.0,212.0 481.2,212.0 481.2,92.0 759.6,92.0 759.6,920.0 150.0,920.0"/></clipPath>
+<path d="M150.0,92.0V920.0M178.8,92.0V920.0M207.6,92.0V920.0M236.4,92.0V920.0M265.2,92.0V920.0M294.0,92.0V920.0M322.8,92.0V920.0M351.6,92.0V920.0M380.4,92.0V920.0M409.2,92.0V920.0M438.0,92.0V920.0M466.8,92.0V920.0M495.6,92.0V920.0M524.4,92.0V920.0M553.2,92.0V920.0M582.0,92.0V920.0M610.8,92.0V920.0M639.6,92.0V920.0M668.4,92.0V920.0M697.2,92.0V920.0M726.0,92.0V920.0M754.8,92.0V920.0M150.0,92.0H759.6M150.0,120.8H759.6M150.0,149.6H759.6M150.0,178.4H759.6M150.0,207.2H759.6M150.0,236.0H759.6M150.0,264.8H759.6M150.0,293.6H759.6M150.0,322.4H759.6M150.0,351.2H759.6M150.0,380.0H759.6M150.0,408.8H759.6M150.0,437.6H759.6M150.0,466.4H759.6M150.0,495.2H759.6M150.0,524.0H759.6M150.0,552.8H759.6M150.0,581.6H759.6M150.0,610.4H759.6M150.0,639.2H759.6M150.0,668.0H759.6M150.0,696.8H759.6M150.0,725.6H759.6M150.0,754.4H759.6M150.0,783.2H759.6M150.0,812.0H759.6M150.0,840.8H759.6M150.0,869.6H759.6M150.0,898.4H759.6" stroke="#eef0f2" stroke-width="1" clip-path="url(#inside)"/>
+<rect x="267.6" y="212.0" width="32.4" height="542.4" fill="#cfd8dc" stroke="#b0bec5" stroke-width="1" opacity="0.6"/>
+<rect x="302.4" y="390.8" width="60.0" height="363.6" fill="#cfd8dc" stroke="#b0bec5" stroke-width="1" opacity="0.6"/>
+<text x="315.0" y="308.0" font-size="9" fill="#607d8b" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 315.0 308.0)" stroke="#fff" stroke-width="3" paint-order="stroke">ducts · 74.5&quot; up</text>
+<polygon points="368.4,212.0 481.2,212.0 481.2,92.0 759.6,92.0 759.6,442.4 368.4,442.4" fill="#e3f2e5" stroke="#2e7d32" stroke-width="4" stroke-linejoin="miter" fill-opacity="0.8"/>
+<polygon points="368.4,442.4 687.6,442.4 687.6,668.0 759.6,668.0 759.6,792.8 426.0,792.8 426.0,720.8 368.4,720.8" fill="#e3edf8" stroke="#2e7d32" stroke-width="4" stroke-linejoin="miter" fill-opacity="0.8"/>
+<polygon points="687.6,442.4 759.6,442.4 759.6,668.0 687.6,668.0" fill="#fdf1dc" stroke="#2e7d32" stroke-width="4" stroke-linejoin="miter" fill-opacity="0.8"/>
+<polygon points="426.0,792.8 759.6,792.8 759.6,920.0 426.0,920.0" fill="#f3e5f5" stroke="#2e7d32" stroke-width="4" stroke-linejoin="miter" fill-opacity="0.8"/>
+<line x1="461.1" y1="212.0" x2="461.1" y2="920.0" stroke="#8d6e63" stroke-width="11.4" stroke-dasharray="10 6" opacity="0.45"/>
+<rect x="34.8" y="212.0" width="115.2" height="86.4" fill="#f5f5f5" stroke="#999" stroke-width="1" />
+<line x1="54.0" y1="212.0" x2="54.0" y2="298.4" stroke="#bbb"/>
+<line x1="73.2" y1="212.0" x2="73.2" y2="298.4" stroke="#bbb"/>
+<line x1="92.4" y1="212.0" x2="92.4" y2="298.4" stroke="#bbb"/>
+<line x1="111.6" y1="212.0" x2="111.6" y2="298.4" stroke="#bbb"/>
+<line x1="130.8" y1="212.0" x2="130.8" y2="298.4" stroke="#bbb"/>
+<text x="92.4" y="317.6" font-size="9" fill="#555" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Stairs</text>
+<polygon points="150.0,212.0 481.2,212.0 481.2,92.0 759.6,92.0 759.6,920.0 150.0,920.0" fill="none" stroke="#424242" stroke-width="7" stroke-linejoin="miter"/>
+<rect x="145.5" y="212.0" width="9.0" height="86.4" fill="#fff" stroke="none" stroke-width="1" />
+<text x="769.2" y="626.0" font-size="9" fill="#999" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(90 769.2 626.0)">garage side</text>
+<rect x="588.0" y="916.0" width="81.6" height="8" fill="#90caf9" stroke="#0d47a1"/>
+<text x="628.8" y="948.8" font-size="8" fill="#1565c0" font-weight="normal" text-anchor="middle" dominant-baseline="middle">window · sill 70&quot;</text>
+<circle cx="461.1" cy="671.6" r="6.0" fill="#555" stroke="#333" stroke-width="1"/>
+<circle cx="461.1" cy="430.4" r="6.0" fill="#555" stroke="#333" stroke-width="1"/>
+<rect x="225.6" y="754.4" width="108.0" height="68.4" fill="#eceff1" stroke="#777" stroke-width="1" />
+<text x="279.6" y="788.6" font-size="9" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Furnace</text>
+<circle cx="189.6" cy="788.0" r="24.0" fill="#eee" stroke="#777" stroke-width="1"/>
+<text x="189.6" y="788.0" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">WH</text>
+<rect x="546.0" y="910.4" width="30.0" height="9.6" fill="#ffcc80" stroke="#e65100" stroke-width="1" />
+<text x="561.0" y="891.2" font-size="8" fill="#bf360c" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Panel</text>
+<circle cx="169.2" cy="609.2" r="6.0" fill="#6d4c41" stroke="#3e2723" stroke-width="1"/>
+<circle cx="733.2" cy="521.6" r="6.0" fill="#6d4c41" stroke="#3e2723" stroke-width="1"/>
+<circle cx="618.6" cy="493.4" r="6.6" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="620.4" y="605.6" width="67.2" height="48.0" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="654.0" y="629.6" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Toilet</text>
+<rect x="471.6" y="447.2" width="86.4" height="50.4" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="514.8" y="472.4" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Vanity 36&quot;</text>
+<rect x="601.2" y="447.2" width="86.4" height="144.0" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="644.4" y="519.2" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 644.4 519.2)">Shower 36 × 60 · uses the floor drain</text>
+<rect x="374.4" y="514.4" width="57.6" height="201.6" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="403.2" y="615.2" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 403.2 615.2)">hang + shelves</text>
+<rect x="432.0" y="730.4" width="250.8" height="57.6" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="557.4" y="759.2" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">hang + shelves</text>
+<rect x="567.6" y="188.0" width="192.0" height="182.4" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="663.6" y="279.2" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">King bed 76 × 80</text>
+<circle cx="174.0" cy="644.0" r="9.6" fill="#e3f2fd" stroke="#666" stroke-width="1"/>
+<circle cx="178.8" cy="694.4" r="22.2" fill="#e3f2fd" stroke="#666" stroke-width="1"/>
+<rect x="151.2" y="356.0" width="72.0" height="64.8" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="187.2" y="388.4" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Dryer</text>
+<rect x="151.2" y="425.6" width="72.0" height="64.8" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="187.2" y="458.0" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Washer</text>
+<rect x="151.2" y="524.0" width="52.8" height="57.6" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="177.6" y="552.8" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Sink</text>
+<rect x="361.2" y="332.0" width="14.4" height="76.8" fill="#fff" stroke="none" stroke-width="1" />
+<path d="M445.2,332.0 A76.8,76.8 0 0 1 368.4,408.8" fill="none" stroke="#2e7d32" stroke-width="0.8" stroke-dasharray="3 2"/>
+<line x1="368.4" y1="332.0" x2="445.2" y2="332.0" stroke="#2e7d32" stroke-width="2"/>
+<rect x="378.0" y="435.2" width="72.0" height="14.4" fill="#fff" stroke="none" stroke-width="1" />
+<rect x="694.8" y="660.8" width="57.6" height="14.4" fill="#fff" stroke="none" stroke-width="1" />
+<path d="M752.4,725.6 A57.6,57.6 0 0 1 694.8,668.0" fill="none" stroke="#2e7d32" stroke-width="0.8" stroke-dasharray="3 2"/>
+<line x1="752.4" y1="668.0" x2="752.4" y2="725.6" stroke="#2e7d32" stroke-width="2"/>
+<rect x="418.8" y="824.0" width="14.4" height="76.8" fill="#fff" stroke="none" stroke-width="1" />
+<path d="M502.8,824.0 A76.8,76.8 0 0 1 426.0,900.8" fill="none" stroke="#2e7d32" stroke-width="0.8" stroke-dasharray="3 2"/>
+<line x1="426.0" y1="824.0" x2="502.8" y2="824.0" stroke="#2e7d32" stroke-width="2"/>
+<rect x="620.4" y="88.0" width="86.4" height="8" fill="#1e88e5" stroke="#0d47a1"/>
+<rect x="606.0" y="34.4" width="115.2" height="57.6" fill="none" stroke="#1e88e5" stroke-dasharray="4 3"/>
+<text x="663.6" y="20.0" font-size="9" fill="#1565c0" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Egress window</text>
+<text x="630.0" y="397.0" font-size="12" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">BEDROOM 5</text>
+<text x="630.0" y="412.0" font-size="9" fill="#33691e" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">149 sq ft</text>
+<text x="548.4" y="689.8" font-size="11" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">BATH + WALK-IN CLOSET</text>
+<text x="548.4" y="704.8" font-size="9" fill="#33691e" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">141 sq ft</text>
+<text x="723.6" y="577.0" font-size="8" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Linen</text>
+<text x="723.6" y="604.0" font-size="8" fill="#555" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">pipe access</text>
+<text x="630.0" y="833.8" font-size="10" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">STORAGE / MECH.</text>
+<text x="630.0" y="848.8" font-size="9" fill="#33691e" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">11&#x27;-7&quot; × 4&#x27;-5&quot; · 51 sq ft</text>
+<text x="630.0" y="860.8" font-size="8" fill="#555" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">electrical panel · window</text>
+<text x="246.0" y="504.8" font-size="10" fill="#888" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 246.0 504.8)" stroke="#fff" stroke-width="3" paint-order="stroke">UNFINISHED · utility · storage · laundry</text>
+<text x="241.2" y="675.2" font-size="8" fill="#1565c0" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Softener (moved)</text>
+<text x="150.0" y="18.0" font-size="18" fill="#222" font-weight="bold" text-anchor="start" dominant-baseline="middle">BASEMENT SKETCH – Option B rev 11</text>
+<text x="150.0" y="40.0" font-size="11" fill="#555" font-weight="normal" text-anchor="start" dominant-baseline="middle">Laundry + utility sink on the west wall · softener by the water main · furnace clearance</text>
+<line x1="150.0" y1="977.6" x2="265.2" y2="977.6" stroke="#333" stroke-width="2"/>
+<line x1="150.0" y1="973.6" x2="150.0" y2="981.6" stroke="#333"/>
+<line x1="178.8" y1="973.6" x2="178.8" y2="981.6" stroke="#333"/>
+<line x1="207.6" y1="973.6" x2="207.6" y2="981.6" stroke="#333"/>
+<line x1="236.4" y1="973.6" x2="236.4" y2="981.6" stroke="#333"/>
+<line x1="265.2" y1="973.6" x2="265.2" y2="981.6" stroke="#333"/>
+<text x="274.8" y="977.6" font-size="9" fill="#555" font-weight="normal" text-anchor="start" dominant-baseline="middle">4 ft · grid is 1 ft</text>
+<path d="M778.8,56.8 l-6,14 h12 z" fill="#333"/>
+<text x="778.8" y="87.2" font-size="10" fill="#333" font-weight="bold" text-anchor="middle" dominant-baseline="middle">N</text>
+<text x="759.6" y="977.6" font-size="9" fill="#999" font-weight="normal" text-anchor="end" dominant-baseline="middle">sketch · not for construction</text>
+</svg>

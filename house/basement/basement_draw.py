@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Draw the 965 basement plan from basement.toml.
 
-    python3 Appendix/basement_draw.py
+    python3 house/basement/basement_draw.py
 
-Reads Appendix/basement.toml and writes Appendix/basement.svg.
+Reads house/basement/basement.toml and writes house/basement/basement.svg.
 Only the Python standard library is needed (3.11+ for tomllib).
 Drawing units are inches; x runs east from the west wall, y runs south
 from the back (north) wall of the bump-out.
@@ -92,6 +92,31 @@ def main():
     s.add('<polyline id="walls" points="' + " ".join(f"{x:g},{y:g}" for x, y in pts) +
           '" fill="none" stroke="#888" stroke-width="6" stroke-linejoin="miter"/>')
 
+    # --- main beam (overhead, runs N-S) ---
+    bm = d.get("beam")
+    if bm:
+        be = bx - bm["gap_west_of_bumpout"]   # east face of the beam
+        bmw = bm["width"]
+        s.add(f'<rect x="{be - bmw:g}" y="{bd:g}" width="{bmw:g}" height="{S - bd:g}" '
+              'fill="#f6efe4" stroke="#8a6d3b" stroke-width="0.6" stroke-dasharray="4 2"/>')
+        s.hdim(be, bx, bd + 12, fmt(bm["gap_west_of_bumpout"]), size=5, tick=2)
+        label = f'Beam overhead, {fmt(bmw)} wide'
+        if "bottom_height" in bm:
+            label += f', bottom {fmt(bm["bottom_height"])} ({ftin(bm["bottom_height"])}) above floor'
+        s.text(be + 2.6, bd + 95, label, 6, "middle", "#8a6d3b", rotate=90)
+        # support posts under the beam, measured to the post center from either
+        # the south wall (center_south) or the main north wall (center_north)
+        for i, post in enumerate(bm.get("posts", []), 1):
+            pr = post["diameter"] / 2
+            pcx = be - bmw / 2
+            pcy = bd + post["center_north"] if "center_north" in post else S - post["center_south"]
+            s.add(f'<circle cx="{pcx:g}" cy="{pcy:g}" r="{pr:g}" fill="#333" stroke="#000" stroke-width="0.5"/>')
+            s.text(pcx - pr - 8, pcy + 2, f'Post {i} ⌀{fmt(post["diameter"])}', 6, "end", "#000")
+            if "center_north" in post:
+                s.vdim(pcx - pr - 4, bd, pcy, fmt(post["center_north"]), size=5, tick=2)
+            else:
+                s.vdim(pcx - pr - 4, pcy, S, fmt(post["center_south"]), size=5, tick=2)
+
     # --- stairs (outside the west wall) ---
     run = st["run"]
     dash = "" if st.get("measured") and False else ' stroke-dasharray="4 3"'
@@ -104,7 +129,11 @@ def main():
     s.text(-run / 2, gap_bot + 22, f'opening {fmt(st["opening_width"])}', 6, "middle")
 
     # --- room labels ---
-    s.text(W / 2, (bd + S) / 2 + 5, "Basement", 16, "middle", "#000")
+    s.text(183, 110, "Basement", 16, "middle", "#000")
+    ceil = d.get("ceiling")
+    if ceil:
+        jh = ceil["joist_height"]
+        s.text(183, 120, f'Ceiling to joists: {fmt(jh)} ({ftin(jh)})', 5.5, "middle", "#444")
     s.text(bx + bw / 2, 30, "Bump-out", 9, "middle", "#000")
     s.text(bx + bw / 2, 40, "(under kitchen)", 6, "middle", "#666")
     s.text(bx / 2, bd - 10, "solid wall (under porch)", 8, "middle", "#666")
@@ -118,6 +147,27 @@ def main():
     s.text(fx + f["width_ew"] / 2, fy + f["depth_ns"] / 2 + 9, f'{fmt(f["width_ew"])} × {fmt(f["depth_ns"])}', 5, "middle")
     s.hdim(0, fx, fy + 1, fmt(f["gap_west"]))
     s.vdim(fx + f["width_ew"] / 2, fy + f["depth_ns"], S, fmt(f["gap_south"]), left=False)
+
+    # --- ducts (overhead) ---
+    for i, du in enumerate(d.get("ducts", []), 1):
+        if du.get("direction", "N-S") != "N-S":
+            continue
+        dx, dw = du["gap_west"], du["width"]
+        y1 = bd + du.get("stop_north", 0)          # north end (main north wall unless it stops short)
+        y2 = fy if du.get("from_furnace") else S   # south end
+        s.add(f'<rect x="{dx:g}" y="{y1:g}" width="{dw:g}" height="{y2 - y1:g}" '
+              'fill="#e8f1f8" stroke="#4a7ba6" stroke-width="0.6" stroke-dasharray="4 2"/>')
+        if "bottom_height" in du:
+            label = f'Duct {i}, {fmt(dw)} wide, bottom {fmt(du["bottom_height"])}'
+        else:
+            label = f'Duct {i} overhead, {fmt(dw)} wide'
+        half = 0.52 * 5 * len(label) / 2           # rough half-length of the label
+        s.text(dx + dw / 2 + 2, y1 + 8 + half, label, 5, "middle", "#4a7ba6", rotate=-90)
+        if "stop_north" in du:
+            s.vdim(dx + dw - 4, bd, y1, fmt(du["stop_north"]), size=5, tick=2)
+            s.hdim(0, dx, y1 + 25, fmt(dx))
+        else:
+            s.hdim(0, dx, bd + 25, fmt(dx))
 
     # --- water heater ---
     wh = d["water_heater"]
@@ -144,7 +194,8 @@ def main():
     r1 = p1["diameter"] / 2
     c1x, c1y = p1["gap_west"] + r1, S - p1["gap_south"] - r1
     s.add(f'<circle cx="{c1x:g}" cy="{c1y:g}" r="{r1:g}" fill="#666" stroke="#000" stroke-width="0.6"/>')
-    s.text(c1x + 5, c1y - 1.5, f'Sewer pipe 1 ({fmt(p1["diameter"])}, from wall)', 6, extra=' fill-opacity="1"')
+    s.text(c1x + 5, c1y - 1.5, f'Sewer pipe 1 ({fmt(p1["diameter"])}, from wall)', 6,
+           extra=' paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"')
     s.hdim(0, p1["gap_west"], c1y + 6, fmt(p1["gap_west"]), size=5, tick=2, above=False)
     s.vdim(-10, c1y + r1, S, fmt(p1["gap_south"]))
 
@@ -170,6 +221,46 @@ def main():
     s.vdim(vx, 0, fd["gap_north"], fmt(fd["gap_north"]))
     s.line(dcx + rd, fd["gap_north"], vx - 3, fd["gap_north"], "#999", 0.3, "2 2")
 
+    # --- water softener: resin tank + brine tank ---
+    bt, rt = d.get("brine_tank"), d.get("softener_tank")
+    lx = None
+    if rt:
+        rr = rt["diameter"] / 2
+        rcx, rcy = W - rt["gap_east"] - rr, S - rt["gap_south"] - rr
+        s.add(f'<circle cx="{rcx:g}" cy="{rcy:g}" r="{rr:g}" fill="#eef4fb" stroke="#333" stroke-width="1"/>')
+        lx = rcx - rr
+    if bt:
+        rb = bt["diameter"] / 2
+        bcx, bcy = W - bt["gap_east"] - rb, S - bt["gap_south"] - rb
+        s.add(f'<circle cx="{bcx:g}" cy="{bcy:g}" r="{rb:g}" fill="#eef4fb" stroke="#333" stroke-width="1"/>')
+        s.text(bcx, bcy + 2, "Brine", 5, "middle", "#000")
+        lx = min(lx, bcx - rb) if lx is not None else bcx - rb
+    if rt or bt:
+        tx = lx - 12                      # right edge of the labels
+        top = (rcy if rt else bcy) - 1
+        s.text(tx, top, "Water softener", 6, "end", "#000")
+        if rt:
+            s.text(tx, rcy + 6, f'resin tank ⌀{fmt(rt["diameter"])}, {fmt(rt["gap_east"])} from E wall', 5, "end")
+            s.line(tx + 1, rcy + 4, rcx - rr, rcy, "#999", 0.3)
+            s.vdim(lx - 5, rcy + rr, S, fmt(rt["gap_south"]))
+        if bt:
+            s.text(tx, bcy + 6, f'brine tank ⌀{fmt(bt["diameter"])}, {fmt(bt["gap_east"])} from E wall', 5, "end")
+            s.vdim(bcx, bcy + rb, S, fmt(bt["gap_south"]))
+
+    # --- windows (south wall) ---
+    for wi in d.get("windows", []):
+        if wi["wall"] != "south":
+            continue
+        wx2 = W - wi["gap_east"]
+        wx1 = wx2 - wi["width"]
+        s.add(f'<rect x="{wx1:g}" y="{S - 3:g}" width="{wi["width"]:g}" height="6" fill="white" stroke="#333" stroke-width="0.6"/>')
+        s.line(wx1, S, wx2, S, "#333", 0.6)
+        label = f'Window {fmt(wi["width"])} wide'
+        if "sill_height" in wi:
+            label += f', sill {fmt(wi["sill_height"])} above floor'
+        s.text(wx2 - 2, S + 14, label, 5, "end", "#000")
+        s.hdim(wx2, W, S + 8, fmt(wi["gap_east"]), size=5, tick=2, above=False)
+
     # --- overall dimensions ---
     c = "#444"
     s.hdim(0, W, S + 20, f"{fmt(W)} ({ftin(W)})", size=8, tick=5, above=False, color=c)
@@ -179,6 +270,13 @@ def main():
     s.line(-run - 10, S, -3, S, "#999", 0.4, "2 2")
     s.hdim(bx, W, -20, f"{fmt(bw)} ({ftin(bw)})", size=8, tick=5, color=c)
     s.vdim(bx - 13, 0, bd, fmt(bd), size=8, tick=5, color=c)
+
+    # --- title ---
+    dr = d.get("drawing")
+    if dr:
+        s.text(-80, -36, dr["title"], 9, "start", "#000", extra=' font-weight="bold"')
+        if "subtitle" in dr:
+            s.text(-80, -27, dr["subtitle"], 5.5, "start", "#444")
 
     # --- north arrow ---
     s.add(f'<g transform="translate({-run - 20:g},-30)"><polygon points="0,-12 5,2 0,-2 -5,2" fill="#222"/>'

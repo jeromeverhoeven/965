@@ -1,0 +1,361 @@
+# 965 basement: PROPOSED OPTION B, rev 2 (bedroom 5 + bathroom + closets)
+#
+# This file is a copy of house/basement/basement.toml (the baseline, tag
+# basement-existing-2026-12-06) with a [proposed] section added at the end.
+# Fix measurements in the baseline, not here.
+#
+# Redraw:  python3 projects/basement-finish/design/option-b/basement_draw.py
+#
+# Units: inches. Proposed items use drawing coordinates: x = inches east of the
+# west wall; y = inches south of the back (north) wall of the bump-out, so the
+# main north wall is y = 50 and the south wall is y = 345.
+
+[drawing]
+title    = "PROPOSED – OPTION B"
+subtitle = "Bedroom 5 + bathroom + closets (rev 2) · concept sketch, not for construction"
+mode     = "proposed"
+
+[outline]
+length_total   = 345    # N-S, south wall to back of bump-out
+width          = 254    # E-W
+bumpout_depth  = 50     # how far the bump-out sticks out north
+bumpout_width  = 116    # flush with the NE corner
+note = "Bump-out is under the kitchen, toward the front window. Rest of the north wall is solid (under the porch)."
+measured = true
+
+[ceiling]
+joist_height   = 86     # floor to the bottom of the floor joists (bare concrete floor)
+note = "No finished ceiling. The main beam hangs 9 in. below the joists (bottom at 77 in.)."
+measured = true
+
+[stairs]
+wall           = "west"
+opening_width  = 36     # along the west wall, starting right at the north wall
+gap_north      = 0
+run            = 80     # how far the stairs go out past the wall (not measured)
+note = "Outside the basement; go up through the west wall to the first floor."
+measured = true          # opening measured; run is a guess
+
+[furnace]
+width_ew       = 45
+depth_ns       = 28.5
+gap_west       = 31.5
+gap_south      = 40.5
+measured = true
+
+[water_heater]
+diameter       = 20     # "about"
+gap_west       = 6.5
+gap_south      = 45
+measured = true
+
+[electrical_panel]
+wall           = "south"
+width          = 12.5
+gap_east       = 76.5
+depth          = 4      # how far it sticks out (not measured)
+measured = true
+
+[sewer_pipe_1]
+diameter       = 4
+gap_west       = 6      # wall to back of pipe
+gap_south      = 127.5
+note = "Comes out of the west wall, then down to the floor."
+measured = true
+
+[sewer_pipe_2]
+diameter       = 4
+gap_east       = 9      # wall to back of pipe
+gap_south      = 164
+note = "Comes up through the floor. Measured 162 from south and 175 from north; split the 4-inch difference."
+measured = true
+
+[floor_drain]
+diameter       = 5.5
+gap_east       = 56
+gap_north      = 164.5  # from the back wall of the bump-out
+note = "Between the two sewer pipes; they connect under the floor."
+measured = true
+
+[brine_tank]
+diameter       = 18.5
+gap_east       = 2.5
+gap_south      = 101
+note = "Water softener brine tank (the salt tank)."
+measured = true
+
+[softener_tank]
+diameter       = 8
+gap_east       = 10
+gap_south      = 121
+note = "Water softener resin tank (the tall cylinder), just north of the brine tank."
+measured = true
+
+[beam]
+width          = 4.75
+gap_west_of_bumpout = 6  # bump-out's west wall to the east face of the beam, at the north wall
+bottom_height  = 77     # floor to the bottom of the beam
+runs           = "N-S, north wall to south wall, down the middle"
+note = "Wood beam, overhead; sits in a pocket in the north wall. Bottom is 77 in. above the floor. Two steel posts under it (see beam.posts)."
+measured = true
+
+[[beam.posts]]
+diameter       = 3
+center_south   = 103.5  # south wall to the center of the post
+note = "Steel post under the beam."
+measured = true
+
+[[beam.posts]]
+diameter       = 3
+center_north   = 91     # main north wall (not the bump-out) to the center of the post
+note = "Steel post under the beam."
+measured = true
+
+[[ducts]]
+direction      = "N-S"
+gap_west       = 49     # west wall to the west edge of the duct
+width          = 13.5
+bottom_height  = 74.5   # floor to the bottom of the duct
+from_furnace   = true   # runs from the top of the furnace to the north wall
+note = "Main duct, overhead. Bottom is 74.5 in. above the floor."
+measured = true
+
+[[ducts]]
+direction      = "N-S"
+gap_west       = 63.5   # west wall to the west edge of the duct
+width          = 25
+bottom_height  = 74.5   # floor to the bottom of the duct
+from_furnace   = true   # runs north from the top of the furnace...
+stop_north     = 74.5   # ...and stops this far short of the main north wall
+note = "Duct, overhead, beside duct 1. Bottom is 74.5 in. above the floor."
+measured = true
+
+[[windows]]
+wall           = "south"
+gap_east       = 37.5   # east wall to the nearest edge of the window
+width          = 34
+sill_height    = 70     # floor to the bottom of the window (assumed; confirm)
+note = "Basement window. Height of the opening not measured yet. Too high to count as an egress window."
+measured = true
+
+
+# ============================================================================
+# PROPOSED: Option B, rev 2
+#   - egress window in the bump-out's north wall (the east wall is the garage)
+#   - no office: walk-in closet, bedroom closet, storage/mechanical room
+# ============================================================================
+[proposed]
+color          = "#2e7d32"
+wall_thickness = 4.5     # 2x4 stud wall plus drywall
+
+# --- new walls (centerlines) ---
+[[proposed.walls]]
+name = "Along the beam (hides both posts)"
+x1 = 129.6
+y1 = 50
+x2 = 129.6
+y2 = 345
+
+[[proposed.walls]]
+name = "Bedroom / hall + bath"
+x1 = 129.6
+y1 = 146
+x2 = 254
+y2 = 146
+
+[[proposed.walls]]
+name = "Hall / bath"
+x1 = 170
+y1 = 146
+x2 = 170
+y2 = 210
+
+[[proposed.walls]]
+name = "Hall + bath / walk-in closet"
+x1 = 129.6
+y1 = 210
+x2 = 254
+y2 = 210
+
+[[proposed.walls]]
+name = "Walk-in closet / softener"
+x1 = 224
+y1 = 210
+x2 = 224
+y2 = 292
+
+[[proposed.walls]]
+name = "Walk-in closet / storage"
+x1 = 129.6
+y1 = 292
+x2 = 224
+y2 = 292
+
+[[proposed.walls]]
+name = "Bedroom closet in the bump-out"
+x1 = 176
+y1 = 0
+x2 = 176
+y2 = 50
+
+# --- doors ---  wall "v" runs N-S at x = at; "h" runs E-W at y = at.
+# swing +1 = opens east/south, -1 = opens west/north
+[[proposed.doors]]
+name = "Hall entry from the stairs side (cased opening)"
+wall = "v"
+at   = 129.6
+from = 152
+to   = 184
+kind = "opening"
+
+[[proposed.doors]]
+name = "Bedroom"
+wall  = "h"
+at    = 146
+from  = 134
+to    = 166
+swing = -1
+
+[[proposed.doors]]
+name = "Bathroom"
+wall  = "v"
+at    = 170
+from  = 148.5
+to    = 176.5
+swing = 1
+
+[[proposed.doors]]
+name = "Walk-in closet"
+wall  = "h"
+at    = 210
+from  = 134
+to    = 166
+swing = 1
+
+[[proposed.doors]]
+name = "Storage / mechanical, from the unfinished side"
+wall  = "v"
+at    = 129.6
+from  = 305
+to    = 337
+swing = -1
+
+# --- fixtures, furniture, notes ---
+[[proposed.fixtures]]
+kind  = "egress_north"
+y     = 0          # the bump-out's north wall
+from  = 196
+to    = 232        # 36 in. wide
+well_depth = 24
+
+[[proposed.fixtures]]
+kind  = "bed"
+rect  = [174, 56, 80, 60]
+head  = "east"
+label = "Queen bed"
+
+[[proposed.fixtures]]
+kind = "closet_doors"
+x1 = 140
+x2 = 174
+y  = 48
+
+[[proposed.fixtures]]
+kind  = "shelves"
+rect  = [198, 214.5, 23.5, 75]
+label = "hang + shelves"
+
+[[proposed.fixtures]]
+kind  = "shelves"
+rect  = [134, 266, 64, 23.5]
+label = "hang + shelves"
+
+[[proposed.fixtures]]
+kind  = "shower"
+rect  = [172.25, 177.75, 60, 30]
+label = "Tub / shower 60 × 30"
+
+[[proposed.fixtures]]
+kind = "toilet"
+tank = [245, 155, 9, 18]
+bowl = [236.5, 164, 9.5, 7]
+
+[[proposed.fixtures]]
+kind = "vanity"
+rect = [233, 185, 21, 22.75]
+
+[[proposed.fixtures]]
+kind  = "clear_zone"
+rect  = [156.25, 306, 30, 36]
+label = "keep clear"
+label_above = "Elec. panel"
+
+[[proposed.fixtures]]
+kind   = "path"
+points = [[2, 68], [105, 68], [105, 168], [142, 168]]
+label  = "walk path · under duct 1 (74½\")"
+label_at = [92, 63]
+
+# --- room names ---
+[[proposed.rooms]]
+name = "BEDROOM 5"
+x = 213
+y = 130
+sub = "≈ 10'-2\" × 7'-10\" + bump-out"
+
+[[proposed.rooms]]
+name = "Closet"
+x = 157
+y = 28
+size = 6
+bold = false
+
+[[proposed.rooms]]
+name = "BATH"
+x = 211
+y = 158
+size = 7
+sub = "≈ 6'-10\" × 5'"
+
+[[proposed.rooms]]
+name = "HALL"
+x = 149
+y = 200
+size = 6
+
+[[proposed.rooms]]
+name = "WALK-IN CLOSET"
+x = 166
+y = 255
+size = 7
+sub = "≈ 7'-8\" × 6'-6\""
+
+[[proposed.rooms]]
+name = "Softener"
+x = 239
+y = 270
+size = 5
+bold = false
+
+[[proposed.rooms]]
+name = "STORAGE / MECH."
+x = 221
+y = 304
+size = 6.5
+sub = "panel · softener · window"
+
+[[proposed.rooms]]
+name = "WH"
+x = 16.5
+y = 292
+size = 5
+bold = false
+color = "#000"
+
+[[proposed.rooms]]
+name = "UNFINISHED · utility · storage · laundry"
+x = 26
+y = 190
+size = 7
+rotate = -90
+color = "#555"
