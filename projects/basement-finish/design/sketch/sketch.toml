@@ -90,7 +90,7 @@ wall = "north"
 y    = 0
 from = 196
 to   = 232
-well_depth = 24
+well_depth = 36   # SPS 321.03(6): areaway at least 36 in. out from the wall
 label = "Egress window"
 
 [[labels]]

@@ -1,0 +1,9 @@
+# Project details for the permit sheets' title blocks.
+# Fill in the blanks before printing; empty values print as a line to write on.
+project     = "965 Pilgrim – Basement Finish"
+address     = "965 Pilgrim Trail, Sun Prairie, WI"
+owner       = ""
+contact     = ""
+prepared_by = "Owner"
+date        = "2026-12-07"
+disclaimer  = "Owner-prepared plans from field measurements. Verify all dimensions in the field. Not a structural design."

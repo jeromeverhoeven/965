@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="17in" height="11in" viewBox="0 0 1632 1056" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<clipPath id="inside"><polygon points="170.0,250.0 446.0,250.0 446.0,150.0 678.0,150.0 678.0,840.0 170.0,840.0"/></clipPath>
+<rect x="268.0" y="250.0" width="27.0" height="452.0" fill="#cfd8dc" stroke="#b0bec5" stroke-width="1" opacity="0.6"/>
+<rect x="297.0" y="399.0" width="50.0" height="303.0" fill="#cfd8dc" stroke="#b0bec5" stroke-width="1" opacity="0.6"/>
+<text x="307.5" y="330.0" font-size="9" fill="#607d8b" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 307.5 330.0)" stroke="#fff" stroke-width="3" paint-order="stroke">ducts · 74.5&quot; up</text>
+<polygon points="352.0,250.0 446.0,250.0 446.0,150.0 678.0,150.0 678.0,442.0 352.0,442.0" fill="#ffffff" stroke="#2e7d32" stroke-width="4" stroke-linejoin="miter" fill-opacity="0.8"/>
+<polygon points="352.0,442.0 618.0,442.0 618.0,630.0 678.0,630.0 678.0,734.0 400.0,734.0 400.0,674.0 352.0,674.0" fill="#ffffff" stroke="#2e7d32" stroke-width="4" stroke-linejoin="miter" fill-opacity="0.8"/>
+<polygon points="618.0,442.0 678.0,442.0 678.0,630.0 618.0,630.0" fill="#ffffff" stroke="#2e7d32" stroke-width="4" stroke-linejoin="miter" fill-opacity="0.8"/>
+<polygon points="400.0,734.0 678.0,734.0 678.0,840.0 400.0,840.0" fill="#ffffff" stroke="#2e7d32" stroke-width="4" stroke-linejoin="miter" fill-opacity="0.8"/>
+<line x1="429.2" y1="250.0" x2="429.2" y2="840.0" stroke="#8d6e63" stroke-width="9.5" stroke-dasharray="10 6" opacity="0.45"/>
+<rect x="74.0" y="250.0" width="96.0" height="72.0" fill="#f5f5f5" stroke="#999" stroke-width="1" />
+<line x1="90.0" y1="250.0" x2="90.0" y2="322.0" stroke="#bbb"/>
+<line x1="106.0" y1="250.0" x2="106.0" y2="322.0" stroke="#bbb"/>
+<line x1="122.0" y1="250.0" x2="122.0" y2="322.0" stroke="#bbb"/>
+<line x1="138.0" y1="250.0" x2="138.0" y2="322.0" stroke="#bbb"/>
+<line x1="154.0" y1="250.0" x2="154.0" y2="322.0" stroke="#bbb"/>
+<text x="122.0" y="338.0" font-size="9" fill="#555" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Stairs</text>
+<polygon points="170.0,250.0 446.0,250.0 446.0,150.0 678.0,150.0 678.0,840.0 170.0,840.0" fill="none" stroke="#424242" stroke-width="7" stroke-linejoin="miter"/>
+<rect x="165.5" y="250.0" width="9.0" height="72.0" fill="#fff" stroke="none" stroke-width="1" />
+<rect x="535.0" y="836.0" width="68.0" height="8" fill="#90caf9" stroke="#0d47a1"/>
+<circle cx="429.2" cy="633.0" r="5.0" fill="#555" stroke="#333" stroke-width="1"/>
+<circle cx="429.2" cy="432.0" r="5.0" fill="#555" stroke="#333" stroke-width="1"/>
+<rect x="233.0" y="702.0" width="90.0" height="57.0" fill="#eceff1" stroke="#777" stroke-width="1" />
+<text x="278.0" y="730.5" font-size="9" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Furnace</text>
+<circle cx="203.0" cy="730.0" r="20.0" fill="#eee" stroke="#777" stroke-width="1"/>
+<text x="203.0" y="730.0" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">WH</text>
+<rect x="500.0" y="832.0" width="25.0" height="8.0" fill="#ffcc80" stroke="#e65100" stroke-width="1" />
+<text x="512.5" y="816.0" font-size="8" fill="#bf360c" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Panel</text>
+<circle cx="186.0" cy="581.0" r="5.0" fill="#6d4c41" stroke="#3e2723" stroke-width="1"/>
+<circle cx="656.0" cy="508.0" r="5.0" fill="#6d4c41" stroke="#3e2723" stroke-width="1"/>
+<circle cx="560.5" cy="484.5" r="5.5" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="562.0" y="578.0" width="56.0" height="40.0" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="590.0" y="598.0" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Toilet</text>
+<rect x="438.0" y="446.0" width="72.0" height="42.0" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="474.0" y="467.0" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Vanity 36&quot;</text>
+<rect x="546.0" y="446.0" width="72.0" height="120.0" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="582.0" y="506.0" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 582.0 506.0)">Shower 36 × 60 · uses the floor drain</text>
+<circle cx="190.0" cy="610.0" r="8.0" fill="#e3f2fd" stroke="#666" stroke-width="1"/>
+<circle cx="194.0" cy="652.0" r="18.5" fill="#e3f2fd" stroke="#666" stroke-width="1"/>
+<rect x="171.0" y="370.0" width="60.0" height="54.0" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="201.0" y="397.0" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Dryer</text>
+<rect x="171.0" y="428.0" width="60.0" height="54.0" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="201.0" y="455.0" font-size="8" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Washer</text>
+<rect x="171.0" y="510.0" width="44.0" height="48.0" fill="#f5f5f5" stroke="#666" stroke-width="1.2" />
+<text x="193.0" y="534.0" font-size="7" fill="#444" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Sink</text>
+<rect x="346.0" y="350.0" width="12.0" height="64.0" fill="#fff" stroke="none" stroke-width="1" />
+<path d="M416.0,350.0 A64.0,64.0 0 0 1 352.0,414.0" fill="none" stroke="#2e7d32" stroke-width="0.8" stroke-dasharray="3 2"/>
+<line x1="352.0" y1="350.0" x2="416.0" y2="350.0" stroke="#2e7d32" stroke-width="2"/>
+<rect x="360.0" y="436.0" width="60.0" height="12.0" fill="#fff" stroke="none" stroke-width="1" />
+<rect x="624.0" y="624.0" width="48.0" height="12.0" fill="#fff" stroke="none" stroke-width="1" />
+<path d="M672.0,678.0 A48.0,48.0 0 0 1 624.0,630.0" fill="none" stroke="#2e7d32" stroke-width="0.8" stroke-dasharray="3 2"/>
+<line x1="672.0" y1="630.0" x2="672.0" y2="678.0" stroke="#2e7d32" stroke-width="2"/>
+<rect x="394.0" y="760.0" width="12.0" height="64.0" fill="#fff" stroke="none" stroke-width="1" />
+<path d="M464.0,760.0 A64.0,64.0 0 0 1 400.0,824.0" fill="none" stroke="#2e7d32" stroke-width="0.8" stroke-dasharray="3 2"/>
+<line x1="400.0" y1="760.0" x2="464.0" y2="760.0" stroke="#2e7d32" stroke-width="2"/>
+<rect x="562.0" y="146.0" width="72.0" height="8" fill="#1e88e5" stroke="#0d47a1"/>
+<rect x="550.0" y="78.0" width="96.0" height="72.0" fill="none" stroke="#1e88e5" stroke-dasharray="4 3"/>
+<text x="598.0" y="66.0" font-size="9" fill="#1565c0" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Egress window</text>
+<text x="570.0" y="403.0" font-size="12" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">BEDROOM 5</text>
+<text x="502.0" y="647.0" font-size="11" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">BATH + WALK-IN CLOSET</text>
+<text x="648.0" y="553.0" font-size="8" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Linen</text>
+<text x="648.0" y="580.0" font-size="8" fill="#555" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">pipe access</text>
+<text x="570.0" y="767.0" font-size="10" fill="#1b5e20" font-weight="bold" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">STORAGE / MECH.</text>
+<text x="570.0" y="794.0" font-size="8" fill="#555" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">electrical panel · window</text>
+<text x="250.0" y="494.0" font-size="10" fill="#888" font-weight="normal" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 250.0 494.0)" stroke="#fff" stroke-width="3" paint-order="stroke">UNFINISHED · utility · storage · laundry</text>
+<text x="246.0" y="636.0" font-size="8" fill="#1565c0" font-weight="normal" text-anchor="middle" dominant-baseline="middle" stroke="#fff" stroke-width="3" paint-order="stroke">Softener (moved)</text>
+<path d="M560.0,484.0 L656.0,508.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="470.0" y="522.0" font-size="9" fill="#2e7d32" font-weight="bold" text-anchor="start" stroke="#fff" stroke-width="3" paint-order="stroke">2&quot; shower (existing floor drain)</text>
+<path d="M474.0,466.0 L474.0,494.0 L560.0,494.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="406.0" y="508.0" font-size="9" fill="#2e7d32" font-weight="bold" text-anchor="start" stroke="#fff" stroke-width="3" paint-order="stroke">1 1/2&quot; vanity</text>
+<path d="M594.0,598.0 L656.0,598.0 L656.0,512.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="622.0" y="614.0" font-size="9" fill="#2e7d32" font-weight="bold" text-anchor="start" stroke="#fff" stroke-width="3" paint-order="stroke">3&quot; toilet</text>
+<circle cx="656.0" cy="508.0" r="8" fill="#fff" stroke="#5d4037" stroke-width="1.2"/>
+<text x="656.0" y="510.5" font-size="7" fill="#5d4037" font-weight="bold" text-anchor="middle">CO</text>
+<path d="M202.0,454.0 L202.0,560.0 L186.0,576.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="162.0" y="460.0" font-size="9" fill="#2e7d32" font-weight="bold" text-anchor="end" stroke="#fff" stroke-width="3" paint-order="stroke">2&quot; washer standpipe</text>
+<path d="M192.0,534.0 L192.0,560.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="162.0" y="540.0" font-size="9" fill="#2e7d32" font-weight="bold" text-anchor="end" stroke="#fff" stroke-width="3" paint-order="stroke">1 1/2&quot; utility sink</text>
+<line x1="190.0" y1="622.0" x2="158.0" y2="646.0" stroke="#1565c0" stroke-width="0.7"/>
+<circle cx="190.0" cy="622.0" r="1.8" fill="#1565c0"/>
+<text x="155.0" y="649.5" font-size="9.5" fill="#1565c0" font-weight="normal" text-anchor="end" stroke="#fff" stroke-width="3" paint-order="stroke">Softener drain, air gap</text>
+<circle cx="646.0" cy="542.0" r="5" fill="none" stroke="#1565c0" stroke-width="1.6"/>
+<line x1="646.0" y1="542.0" x2="642.0" y2="450.0" stroke="#1565c0" stroke-width="0.7"/>
+<circle cx="646.0" cy="542.0" r="1.8" fill="#1565c0"/>
+<text x="639.0" y="453.5" font-size="9.5" fill="#1565c0" font-weight="normal" text-anchor="end" stroke="#fff" stroke-width="3" paint-order="stroke">Vents up in the wet wall to the existing vent</text>
+<line x1="178.0" y1="690.0" x2="158.0" y2="702.0" stroke="#5d4037" stroke-width="0.7"/>
+<circle cx="178.0" cy="690.0" r="1.8" fill="#5d4037"/>
+<text x="155.0" y="705.5" font-size="9.5" fill="#5d4037" font-weight="normal" text-anchor="end" stroke="#fff" stroke-width="3" paint-order="stroke">Water main + shutoff</text>
+<path d="M718.0,68.0 l-8,20 h16 z" fill="#111"/>
+<text x="718.0" y="102.0" font-size="12" fill="#111" font-weight="bold" text-anchor="middle">N</text>
+<line x1="170.0" y1="944.0" x2="362.0" y2="944.0" stroke="#111" stroke-width="2"/>
+<line x1="170.0" y1="939.0" x2="170.0" y2="949.0" stroke="#111"/>
+<line x1="194.0" y1="941.0" x2="194.0" y2="947.0" stroke="#111"/>
+<line x1="218.0" y1="941.0" x2="218.0" y2="947.0" stroke="#111"/>
+<line x1="242.0" y1="941.0" x2="242.0" y2="947.0" stroke="#111"/>
+<line x1="266.0" y1="939.0" x2="266.0" y2="949.0" stroke="#111"/>
+<line x1="290.0" y1="941.0" x2="290.0" y2="947.0" stroke="#111"/>
+<line x1="314.0" y1="941.0" x2="314.0" y2="947.0" stroke="#111"/>
+<line x1="338.0" y1="941.0" x2="338.0" y2="947.0" stroke="#111"/>
+<line x1="362.0" y1="939.0" x2="362.0" y2="949.0" stroke="#111"/>
+<text x="170.0" y="962.0" font-size="9" fill="#111" font-weight="normal" text-anchor="middle">0</text>
+<text x="266.0" y="962.0" font-size="9" fill="#111" font-weight="normal" text-anchor="middle">4&#x27;</text>
+<text x="362.0" y="962.0" font-size="9" fill="#111" font-weight="normal" text-anchor="middle">8&#x27;</text>
+<text x="378.0" y="948.0" font-size="10" fill="#111" font-weight="bold" text-anchor="start">SCALE: 1/4&quot; = 1&#x27;-0&quot; (on 11x17 paper)</text>
+<text x="170.0" y="922.0" font-size="15" fill="#111" font-weight="bold" text-anchor="start">PLUMBING PLAN</text>
+<text x="760.0" y="60.0" font-size="13" fill="#111" font-weight="bold" text-anchor="start">FIXTURES</text>
+<line x1="760" y1="65" x2="1140" y2="65" stroke="#111" stroke-width="1"/>
+<text x="764.0" y="83.0" font-size="10" fill="#111" font-weight="bold" text-anchor="start">Fixture</text>
+<text x="884.0" y="83.0" font-size="10" fill="#111" font-weight="bold" text-anchor="start">Drain</text>
+<text x="974.0" y="83.0" font-size="10" fill="#111" font-weight="bold" text-anchor="start">Connects to</text>
+<text x="1094.0" y="83.0" font-size="10" fill="#111" font-weight="bold" text-anchor="start">Notes</text>
+<line x1="760" y1="88" x2="1350" y2="88" stroke="#111"/>
+<text x="764.0" y="100.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Shower 36 x 60</text>
+<text x="884.0" y="100.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">2&quot;</text>
+<text x="974.0" y="100.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">East stack</text>
+<text x="1094.0" y="100.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Replaces the floor drain; new trap</text>
+<text x="764.0" y="117.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Toilet</text>
+<text x="884.0" y="117.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">3&quot;</text>
+<text x="974.0" y="117.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">East stack</text>
+<text x="1094.0" y="117.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Floor flange; 15&quot; min. to side walls</text>
+<text x="764.0" y="134.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Vanity</text>
+<text x="884.0" y="134.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">1 1/2&quot;</text>
+<text x="974.0" y="134.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Shower branch</text>
+<text x="1094.0" y="134.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Trap arm to the 2&quot; branch</text>
+<text x="764.0" y="151.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Washer</text>
+<text x="884.0" y="151.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">2&quot; standpipe</text>
+<text x="974.0" y="151.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">West line</text>
+<text x="1094.0" y="151.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Trap below the standpipe</text>
+<text x="764.0" y="168.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Utility sink</text>
+<text x="884.0" y="168.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">1 1/2&quot;</text>
+<text x="974.0" y="168.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">West line</text>
+<text x="1094.0" y="168.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Laundry tub</text>
+<text x="764.0" y="185.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Water softener</text>
+<text x="884.0" y="185.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Air gap</text>
+<text x="974.0" y="185.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Sink / standpipe</text>
+<text x="1094.0" y="185.0" font-size="10" fill="#111" font-weight="normal" text-anchor="start">Relocated next to the water main</text>
+<line x1="760" y1="190" x2="1350" y2="190" stroke="#bbb"/>
+<text x="760.0" y="218.0" font-size="13" fill="#111" font-weight="bold" text-anchor="start">LEGEND</text>
+<line x1="760" y1="223" x2="1140" y2="223" stroke="#111" stroke-width="1"/>
+<line x1="760" y1="237" x2="794" y2="237" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="804.0" y="241.0" font-size="10.5" fill="#222" font-weight="normal" text-anchor="start">New drain under the slab (approximate route)</text>
+<circle cx="777" cy="255" r="8" fill="#fff" stroke="#5d4037" stroke-width="1.2"/>
+<text x="777.0" y="258.0" font-size="7" fill="#5d4037" font-weight="bold" text-anchor="middle">CO</text>
+<text x="804.0" y="259.0" font-size="10.5" fill="#222" font-weight="normal" text-anchor="start">Cleanout at the stack connection (access from the linen closet)</text>
+<circle cx="777" cy="273" r="5" fill="none" stroke="#1565c0" stroke-width="1.6"/>
+<text x="804.0" y="277.0" font-size="10.5" fill="#222" font-weight="normal" text-anchor="start">Vent riser in the wet wall</text>
+<text x="760.0" y="303.0" font-size="13" fill="#111" font-weight="bold" text-anchor="start">PLUMBING NOTES</text>
+<line x1="760" y1="308" x2="1140" y2="308" stroke="#111" stroke-width="1"/>
+<text x="760.0" y="326.0" font-size="10" fill="#222" font-weight="normal" text-anchor="start">• All work per Wisconsin plumbing code (SPS 381-387). Drain sizes shown are</text>
+<text x="760.0" y="339.5" font-size="10" fill="#222" font-weight="normal" text-anchor="start">   typical minimums; final sizing and routes by the plumber.</text>
+<text x="760.0" y="353.0" font-size="10" fill="#222" font-weight="normal" text-anchor="start">• Saw-cut and remove the slab along the drain routes; new PVC DWV drains on</text>
+<text x="760.0" y="366.5" font-size="10" fill="#222" font-weight="normal" text-anchor="start">   compacted bedding; slope 1/4&quot; per foot.</text>
+<text x="760.0" y="380.0" font-size="10" fill="#222" font-weight="normal" text-anchor="start">• Under-slab drains get a water or air test and inspection BEFORE the slab is</text>
+<text x="760.0" y="393.5" font-size="10" fill="#222" font-weight="normal" text-anchor="start">   patched.</text>
+<text x="760.0" y="407.0" font-size="10" fill="#222" font-weight="normal" text-anchor="start">• The existing floor drain is reused as the shower drain: replace the grate</text>
+<text x="760.0" y="420.5" font-size="10" fill="#222" font-weight="normal" text-anchor="start">   and trap as needed for a shower.</text>
+<text x="760.0" y="434.0" font-size="10" fill="#222" font-weight="normal" text-anchor="start">• Each fixture is vented; vents run up in the wet wall behind the shower and</text>
+<text x="760.0" y="447.5" font-size="10" fill="#222" font-weight="normal" text-anchor="start">   toilet and tie into the existing vent.</text>
+<text x="760.0" y="461.0" font-size="10" fill="#222" font-weight="normal" text-anchor="start">• Water supply: PEX from the existing lines near the water main and water</text>
+<text x="760.0" y="474.5" font-size="10" fill="#222" font-weight="normal" text-anchor="start">   heater. Shower valve thermostatic or pressure-balancing.</text>
+<text x="760.0" y="488.0" font-size="10" fill="#222" font-weight="normal" text-anchor="start">• Water softener moves next to the water main on the west wall, with a bypass</text>
+<text x="760.0" y="501.5" font-size="10" fill="#222" font-weight="normal" text-anchor="start">   valve; hose bibs stay on hard water.</text>
+<text x="760.0" y="515.0" font-size="10" fill="#222" font-weight="normal" text-anchor="start">• Gas dryer option: new gas branch with shutoff valve, sized by the installer.</text>
+<rect x="18" y="18" width="1596" height="1020" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="1184" y="848" width="430" height="190" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="1196.0" y="872.0" font-size="15" fill="#111" font-weight="bold" text-anchor="start">965 Pilgrim – Basement Finish</text>
+<text x="1196.0" y="892.0" font-size="12" fill="#222" font-weight="normal" text-anchor="start">965 Pilgrim Trail, Sun Prairie, WI</text>
+<line x1="1184" y1="904" x2="1614" y2="904" stroke="#111"/>
+<text x="1196.0" y="922.0" font-size="9.5" fill="#555" font-weight="normal" text-anchor="start">Owner</text>
+<line x1="1294" y1="924" x2="1484" y2="924" stroke="#999"/>
+<text x="1196.0" y="940.0" font-size="9.5" fill="#555" font-weight="normal" text-anchor="start">Phone / email</text>
+<line x1="1294" y1="942" x2="1484" y2="942" stroke="#999"/>
+<text x="1196.0" y="958.0" font-size="9.5" fill="#555" font-weight="normal" text-anchor="start">Prepared by</text>
+<text x="1294.0" y="958.0" font-size="11" fill="#222" font-weight="normal" text-anchor="start">Owner</text>
+<text x="1196.0" y="976.0" font-size="9.5" fill="#555" font-weight="normal" text-anchor="start">Date</text>
+<text x="1294.0" y="976.0" font-size="11" fill="#222" font-weight="normal" text-anchor="start">2026-12-07</text>
+<line x1="1494" y1="904" x2="1494" y2="1038" stroke="#111"/>
+<text x="1554.0" y="936.0" font-size="9.5" fill="#555" font-weight="normal" text-anchor="middle">SHEET</text>
+<text x="1554.0" y="976.0" font-size="34" fill="#111" font-weight="bold" text-anchor="middle">P1</text>
+<text x="1554.0" y="998.0" font-size="10" fill="#555" font-weight="normal" text-anchor="middle">4 of 5</text>
+<line x1="1184" y1="1006" x2="1494" y2="1006" stroke="#111"/>
+<text x="1196.0" y="1027.0" font-size="13" fill="#111" font-weight="bold" text-anchor="start">PLUMBING PLAN</text>
+<text x="1196.0" y="1051.0" font-size="8.5" fill="#666" font-weight="normal" text-anchor="start">Owner-prepared plans from field measurements. Verify all dimensions in the field. Not a structural design.</text>
+</svg>
