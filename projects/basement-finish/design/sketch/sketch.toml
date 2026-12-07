@@ -18,8 +18,8 @@
 #          kind = "opening" (no door) or "bifold".
 # Windows: wall = "north" with y = 0 (bump-out) or 50 (main north wall); from/to in x; well_depth.
 
-title    = "BASEMENT SKETCH – Option B rev 6"
-subtitle = "Bath + walk-in closet through an open entry from the bedroom · toilet and tub/shower moved"
+title    = "BASEMENT SKETCH – Option B rev 7"
+subtitle = "Shower over the existing floor drain · toilet by the sewer pipe · open entry from the bedroom"
 
 [[rooms]]
 name = "BEDROOM 5"
@@ -79,8 +79,8 @@ color  = "#888"
 
 # Simple boxes for fixtures and furniture: rect = [x1, y1, x2, y2] or center + diameter.
 [[items]]
-label = "Toilet"
-rect  = [173, 148, 193, 176]
+label = "Toilet (tank east)"
+rect  = [212, 186, 240, 206]
 size  = 7
 
 [[items]]
@@ -89,8 +89,8 @@ rect  = [134, 148, 170, 169]
 size  = 7
 
 [[items]]
-label = "Tub / shower 60 × 30"
-rect  = [196, 148, 226, 208]
+label = "Shower 60 × 36 · uses the floor drain"
+rect  = [174, 148, 234, 184]
 size  = 7
 
 [[items]]
