@@ -258,7 +258,7 @@ class Sketch:
             cx, cy = r.get("label_at", centroid(pts))
             fs = r.get("size", 12)
             self.text(cx, cy - 7 / S, r["name"], fs, "#1b5e20", "bold", halo=True)
-            sub = " · ".join(s for s in (size, f"{area:.0f} sq ft") if s) if r.get("show_size", True) else ""
+            sub = " · ".join(s for s in (size if r.get("show_dims", True) else "", f"{area:.0f} sq ft") if s) if r.get("show_size", True) else ""
             if sub:
                 self.text(cx, cy + 8 / S, sub, 9, "#33691e", halo=True)
             if r.get("note"):

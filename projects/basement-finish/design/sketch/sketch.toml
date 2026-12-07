@@ -7,47 +7,49 @@
 #   x = inches east of the west wall (east wall x = 254)
 #   y = inches south of the bump-out's back wall (main north wall y = 50, south wall y = 345)
 # Handy lines: beam centerline x = 129.6 · bump-out west wall x = 138
+#              wall against the east side of duct 2 (the big duct) x = 91
 #
 # Rooms:   rect = [x1, y1, x2, y2]  or  poly = [[x, y], ...] for L-shapes.
 #          Size and square feet are printed for you (centerline sizes).
-#          Optional: label_at = [x, y], size = 12, note = "...", color = "#hex", show_size = false
+#          Optional: label_at = [x, y], size = 12, note = "...", color = "#hex",
+#          show_size = false (no size line), show_dims = false (square feet only)
 # Doors:   wall = "v" (runs N-S at x = at) or "h" (runs E-W at y = at); from/to along the wall.
 #          swing = "n" / "s" / "e" / "w" (side it opens into); hinge = "start" or "end";
 #          kind = "opening" (no door) or "bifold".
 # Windows: wall = "north" with y = 0 (bump-out) or 50 (main north wall); from/to in x; well_depth.
 
-title    = "BASEMENT SKETCH – Option B rev 3"
-subtitle = "Bedroom entered from the laundry side · bath and walk-in closet open only off the bedroom"
+title    = "BASEMENT SKETCH – Option B rev 4"
+subtitle = "West wall moved over against the big duct · bath and walk-in closet open only off the bedroom"
 
 [[rooms]]
 name = "BEDROOM 5"
-poly = [[129.6, 50], [138, 50], [138, 0], [254, 0], [254, 146], [129.6, 146]]
+poly = [[91, 50], [138, 50], [138, 0], [254, 0], [254, 146], [91, 146]]
 label_at = [212, 129]
 
 [[rooms]]
 name = "BATH"
 rect = [170, 146, 254, 210]
-label_at = [183, 162]
+label_at = [185, 162]
+show_dims = false
 size = 10
 
 [[rooms]]
 name = "WALK-IN CLOSET"
-poly = [[129.6, 146], [170, 146], [170, 210], [224, 210], [224, 292], [129.6, 292]]
-label_at = [177, 252]
+poly = [[91, 146], [170, 146], [170, 210], [224, 210], [224, 292], [91, 292]]
+label_at = [170, 262]
 size = 11
-note = "plus the 3'-4\" wide entry off the bedroom"
 
 [[rooms]]
 name = "STORAGE / MECH."
-poly = [[129.6, 292], [224, 292], [224, 210], [254, 210], [254, 345], [129.6, 345]]
-label_at = [200, 310]
+poly = [[91, 292], [224, 292], [224, 210], [254, 210], [254, 345], [91, 345]]
+label_at = [160, 312]
 size = 10
 note = "panel · softener · window"
 
 [[doors]]
 name  = "Bedroom, from the laundry / unfinished side"
 wall  = "v"
-at    = 129.6
+at    = 91
 from  = 100
 to    = 132
 swing = "e"
@@ -71,10 +73,10 @@ swing = "s"
 [[doors]]
 name  = "Storage, from the unfinished side"
 wall  = "v"
-at    = 129.6
+at    = 91
 from  = 305
 to    = 337
-swing = "w"
+swing = "e"
 
 [[windows]]
 wall = "north"
@@ -86,7 +88,7 @@ label = "Egress window"
 
 [[labels]]
 text   = "UNFINISHED · utility · storage · laundry"
-at     = [108, 200]
+at     = [32, 190]
 rotate = -90
 color  = "#888"
 
